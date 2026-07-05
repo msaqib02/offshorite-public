@@ -1,0 +1,371 @@
+{
+  "nav": {
+    "home": "Главная",
+    "services": "Услуги",
+    "about": "О нас",
+    "blog": "Блог",
+    "contact": "Контакты"
+  },
+  "cta": {
+    "primary": "Получить бесплатную консультацию",
+    "secondary": "Изучить услуги",
+    "discuss": "Обсудить ваш проект",
+    "learn": "Подробнее",
+    "schedule": "Запланировать discovery-звонок",
+    "send": "Подготовить письмо"
+  },
+  "common": {
+    "home": "Главная",
+    "about": "О нас",
+    "services": "Услуги",
+    "contact": "Контакты",
+    "cmsDevelopment": "Разработка CMS",
+    "notFoundTitle": "Страница не найдена",
+    "notFoundText": "Запрошенная страница недоступна. Используйте навигацию, чтобы продолжить изучение Offshorite.",
+    "backToTop": "Наверх",
+    "language": "Язык",
+    "coreServices": "Основные услуги",
+    "cmsPlatforms": "CMS-платформы",
+    "basedInRegina": "Базируемся в Regina, Canada",
+    "team": "Команда",
+    "openMapsLabel": "Открыть местоположение в Google Maps",
+    "skipToContent": "Перейти к основному содержимому",
+    "brandName": "Offshorite",
+    "brandEyebrow": "Offshorite",
+    "homeAriaLabel": "Главная Offshorite",
+    "openMenu": "Открыть меню навигации",
+    "mainNav": "Основная навигация",
+    "breadcrumbNav": "Навигационная цепочка",
+    "companyLocation": "Реджайна, Саскачеван, Канада",
+    "serviceCategoriesAria": "Категории услуг"
+  },
+  "home": {
+    "eyebrow": "Offshore IT-эксперты",
+    "title": "Цифровая трансформация legacy-платформ",
+    "subtitle": "Offshorite помогает компаниям модернизировать существующие legacy-платформы, мигрировать между CMS-фреймворками, перестраивать устаревшие приложения, внедрять AI-воркфлоу и переводить критически важные системы на cloud-ready архитектуру.",
+    "servicesTitle": "Услуги трансформации",
+    "servicesText": "AI-ускоренная модернизация, CMS-миграции, кастомные web и mobile приложения, cloud, QA, интеграции и delivery leadership.",
+    "whyTitle": "Почему Offshorite",
+    "whyItems": [
+      "Offshore IT-эксперты, сфокусированные на трансформации legacy-платформ",
+      "Планирование CMS-to-CMS миграции, моделирование контента и перестройка редакторских workflow",
+      "Модернизация приложений в web, mobile, API, cloud и базах данных",
+      "Структурированные discovery-артефакты, roadmap, тест-кейсы и автоматизация workflow",
+      "Эффективная по стоимости delivery с senior-архитектурой и прозрачным исполнением"
+    ],
+    "proof": [
+      {
+        "value": "12",
+        "label": "линий услуг"
+      },
+      {
+        "value": "CMS",
+        "label": "multi-framework миграции"
+      },
+      {
+        "value": "AI",
+        "label": "ускоренная модернизация"
+      }
+    ],
+    "testimonialsTitle": "Результаты клиентов",
+    "testimonialsText": "Истории успеха в AI, mobile, CMS, cloud, QA, интеграциях и delivery leadership.",
+    "bottomCta": "Готовы превратить legacy-платформу в современный цифровой продукт? Давайте обсудим.",
+    "visualBandEyebrow": "От legacy к modern",
+    "visualBandTitle": "AI-ускоренная трансформация web, mobile, CMS, cloud и QA",
+    "visualBandText": "Мы используем AI для ускорения discovery, content mapping, test planning, документации, support workflow и roadmap модернизации, сохраняя архитектуру и delivery привязанными к реальным бизнес-системам.",
+    "operatingEyebrow": "Операционная модель",
+    "operatingLead": "Offshorite создана для организаций, у которых уже есть платформы, контент, данные, интеграции и пользователи. Мы помогаем превратить существующее в современные, поддерживаемые цифровые продукты.",
+    "recentProjectsTitle": "Примеры недавних проектов",
+    "recentProjectsText": "Представительные работы по трансформации: CMS-миграция, модернизация приложений, mobile delivery и AI-автоматизация.",
+    "technologyEyebrow": "Технологический стек",
+    "technologyTitle": "Фреймворки, платформы и CMS-экосистемы",
+    "toolchainEyebrow": "Инструменты delivery",
+    "toolchainTitle": "Инструменты engineering, QA, DevOps и AI"
+  },
+  "clients": {
+    "eyebrow": "Нам доверяют растущие команды",
+    "title": "Клиентский опыт",
+    "text": "Избранные бренды и продуктовые команды, связанные с delivery Offshorite.",
+    "carouselLabel": "Карусель логотипов клиентов"
+  },
+  "cookie": {
+    "ariaLabel": "Уведомление о согласии на cookie",
+    "title": "Настройки cookie",
+    "text": "Мы используем необходимые cookie для работы сайта и можем использовать аналитические cookie для улучшения опыта. Вы можете принять или отклонить необязательные cookie.",
+    "reject": "Отклонить",
+    "accept": "Принять"
+  },
+  "blog": {
+    "eyebrow": "Инсайты",
+    "title": "Блог Offshorite",
+    "intro": "Практические материалы о CMS, cloud architecture, digital transformation, offshore delivery, QA, AI automation и современной разработке.",
+    "latestTitle": "Новые статьи",
+    "latestText": "Просматривайте инсайты Offshorite по категориям. Новые статьи добавляются через JSON-файл блога.",
+    "categories": "Категории блога",
+    "allCategories": "Все",
+    "readArticle": "Читать статью",
+    "published": "Опубликовано",
+    "updated": "Обновлено",
+    "readingTime": "Время чтения",
+    "tags": "Теги",
+    "keywords": "SEO-ключевые слова",
+    "backToBlog": "Назад к блогу",
+    "empty": "В этой категории пока нет статей.",
+    "notFoundTitle": "Статья блога не найдена",
+    "notFoundText": "Запрошенная статья блога Offshorite недоступна.",
+    "seoTitle": "Блог | Инсайты Offshorite по цифровой трансформации",
+    "seoDescription": "Читайте инсайты Offshorite о CMS migration, Orchard Core, Azure, AWS, cloud architecture, DevOps, AI automation, offshore development и digital transformation."
+  },
+  "about": {
+    "title": "Об Offshorite",
+    "punchline": "Offshore IT-эксперты для цифровой трансформации legacy-платформ",
+    "body": "Offshorite — offshore IT-консалтинг с базой в Regina, Canada, созданный для компаний, которым нужно модернизировать существующее ПО, мигрировать CMS-платформы, перестраивать устаревшие приложения и превращать фрагментированные системы в масштабируемые цифровые продукты.",
+    "body2": "Команда сочетает AI-анализ, software architecture, CMS-экспертизу, cloud engineering, mobile development, QA-дисциплину и project leadership для снижения рисков трансформации.",
+    "team": "Эксперты модернизации, практичное исполнение",
+    "values": [
+      "Legacy discovery",
+      "CMS migration strategy",
+      "Cloud-ready rebuilds",
+      "AI-assisted delivery"
+    ],
+    "teamEyebrow": "Команда",
+    "focusLead": "Мы фокусируемся на существующих платформах: что нужно сохранить, что перестроить, что автоматизировать и что требует более безопасного пути миграции.",
+    "focusBody": "Это включает CMS-миграции, модернизацию приложений, cloud architecture, API integration, QA strategy, mobile experience и AI-assisted transformation planning.",
+    "purposeEyebrow": "Цель",
+    "purposeTitle": "Почему мы делаем то, что делаем",
+    "purposeBody": "В Offshorite мы считаем, что технологии должны упрощать рост бизнеса, а не усложнять его. Многим компаниям трудно найти надежных технических специалистов, управлять цифровой трансформацией, контролировать стоимость разработки и доставлять проекты с правильным балансом скорости и качества. Мы создали Offshorite, чтобы закрыть этот разрыв, предоставляя доступ к квалифицированным offshore IT-командам, сильному техническому лидерству и экономичным моделям delivery.",
+    "purposeBody2": "Наша цель — помочь компаниям уверенно проходить изменения: модернизировать legacy-системы, строить масштабируемые web-приложения, переходить в cloud, улучшать CMS-платформы или усиливать QA и delivery-процессы.",
+    "companyEyebrow": "Компания",
+    "companyTitle": "Об Offshorite",
+    "companyBody": "Offshorite — offshore IT-консалтинг, основанный на более чем 15 годах практического опыта в software development, solution architecture, CMS-платформах, cloud services и technical project management. Наш опыт включает enterprise-приложения, глобальных клиентов, agile-команды, cloud infrastructure и современные web-технологии.",
+    "companyBody2": "Мы специализируемся на практичных, масштабируемых и экономичных технологических решениях в CMS development, custom web application development, Azure и AWS cloud services, QA testing и project management. Благодаря опыту с .NET Core, React, Next.js, Node.js, Orchard CMS, WordPress, Kentico, Umbraco, Kontent.ai, Azure и AWS, Offshorite помогает превращать сложные технические задачи в надежные цифровые решения.",
+    "companyBody3": "Нас отличает способность сочетать глубокую техническую экспертизу с сильной ответственностью за проект. Мы не просто пишем код, мы понимаем бизнес-цели, управляем delivery, ясно коммуницируем и строим решения для долгосрочного роста.",
+    "visionEyebrow": "Направление",
+    "visionTitle": "Наше видение",
+    "visionBody": "Наше видение — стать надежным offshore technology partner для компаний, которые хотят эффективно масштабироваться, уверенно модернизироваться и конкурировать в digital-first мире.",
+    "visionBody2": "Мы стремимся строить долгосрочные партнерства, предоставляя качественные IT-услуги через квалифицированных людей, прозрачную коммуникацию и надежное исполнение. Поддерживая startup, растущий бизнес или зрелую enterprise-организацию, Offshorite фокусируется на масштабируемых, безопасных технологических решениях, связанных с реальными бизнес-результатами.",
+    "visionBody3": "Мы видим Offshorite компанией, которая помогает организациям снижать delivery-риск, получать доступ к сертифицированным техническим талантам, оптимизировать затраты и успешно проходить цифровую трансформацию.",
+    "contactEyebrow": "Начать разговор",
+    "contactTitle": "Расскажите, что вы хотите построить или модернизировать",
+    "contactText": "Используйте ту же контактную форму, чтобы поделиться с командой Offshorite целями по платформе, CMS, cloud, QA или delivery.",
+    "imageAlt": "Delivery-команда Offshorite совместно работает над технологической стратегией"
+  },
+  "services": {
+    "title": "Услуги",
+    "tagline": "Услуги цифровой трансформации для существующих платформ",
+    "all": "Все услуги",
+    "capabilities": "Возможности",
+    "technologies": "Технологии и инструменты",
+    "why": "Почему Offshorite",
+    "overview": "Изучите услуги, ориентированные на модернизацию, миграцию, перестройку, автоматизацию, тестирование и долгосрочную поддержку.",
+    "visualBandEyebrow": "Delivery-экосистема",
+    "visualBandTitle": "Связанные услуги для трансформации legacy-платформ",
+    "visualBandText": "Каждая услуга объединяет анализ бизнес-workflow, архитектуру, реализацию, тестирование, миграцию и поддержку."
+  },
+  "contact": {
+    "title": "Связаться с Offshorite",
+    "intro": "Базируясь в Regina, Canada, Offshorite помогает командам трансформировать legacy-системы, CMS-платформы, приложения и workflow.",
+    "name": "Имя",
+    "email": "Email",
+    "company": "Компания",
+    "service": "Интересующая услуга",
+    "budget": "Бюджетный диапазон",
+    "timeline": "Сроки",
+    "message": "Сообщение",
+    "placeholder": "Опишите текущую платформу, CMS, pain points, пользователей, интеграции и цели модернизации.",
+    "direct": "Предпочитаете прямой email?",
+    "note": "Эта статическая форма готовит черновик письма. В production те же поля можно подключить к API или serverless-функции.",
+    "visualBandEyebrow": "Discovery workshop",
+    "visualBandTitle": "Начните с вашей текущей платформы",
+    "visualBandText": "Расскажите о legacy-приложении, CMS-фреймворке, интеграциях, пользователях, content model, pain points и целях трансформации. Мы сформируем практичный roadmap.",
+    "mailtoSubject": "Новый запрос Offshorite - {service}",
+    "mailtoBody": "Имя: {name}\nEmail: {email}\nКомпания: {company}\nИнтересующая услуга: {service}\nБюджет: {budget}\nСроки: {timeline}\n\nСообщение:\n{message}\n\nОтправлено: {submittedAt}"
+  },
+  "serviceDetail": {
+    "visualBandEyebrow": "Service blueprint",
+    "visualBandTitle": "{service} для реальной работы по модернизации",
+    "visualBandText": "Возможности определяются через поведение приложения, ограничения платформы, интеграции, данные, QA, release strategy и измеримую бизнес-ценность."
+  },
+  "cmsPlatform": {
+    "visualBandEyebrow": "CMS migration",
+    "visualBandTitle": "CMS-работа должна защищать контент, SEO, редакторов и будущую delivery",
+    "migrationFocus": "Фокус миграции",
+    "whatGetsCovered": "Что покрывается",
+    "coverageItems": [
+      "Инвентаризация контента",
+      "URL-редиректы",
+      "Перестройка шаблонов",
+      "Редакторский workflow",
+      "Сохранение SEO",
+      "Cloud deployment"
+    ],
+    "relatedTitle": "Связанные CMS-услуги",
+    "relatedText": "Изучите полную услугу CMS-модернизации и миграции.",
+    "viewCmsDev": "Смотреть CMS Development",
+    "leadExtra": "Мы планируем source-to-target content mapping, redirects, media migration, template rebuilds, custom modules, editor roles, workflow approvals, integrations и deployment readiness.",
+    "ctaPrefix": "Спланируйте миграцию или модернизацию {platform} с Offshorite."
+  },
+  "graph": {
+    "eyebrow": "Transformation intelligence",
+    "title": "Прогресс модернизации должен быть видимым.",
+    "text": "Offshorite отслеживает readiness по legacy discovery, CMS migration, app rebuild, QA coverage и cloud launch planning.",
+    "readinessScore": "Readiness score",
+    "transformationHealth": "Transformation health"
+  },
+  "capability": {
+    "label": "Capability",
+    "whatWeDefine": "Что мы определяем",
+    "businessOutcome": "Бизнес-результат",
+    "overviewFallback": "Эта capability реализуется как конкретный {service} workstream с product, engineering, QA, integration и launch requirements вокруг модернизируемой системы.",
+    "listAria": "Возможности {service}"
+  },
+  "demoProjects": {
+    "title": "Demo Projects",
+    "text": "Примеры engagements, показывающие, как эта услуга применяется к реальной модернизации."
+  },
+  "footer": {
+    "summary": "Offshorite — команда offshore IT-экспертов, помогающая компаниям цифрово трансформировать legacy-платформы, мигрировать CMS-фреймворки, модернизировать приложения и поставлять cloud-ready software.",
+    "quick": "Быстрые ссылки",
+    "contact": "Контакты"
+  },
+  "categories": [
+    {
+      "name": "AI и автоматизация",
+      "summary": "AI-assisted discovery, workflow automation, legacy analysis, support assistants и intelligent product features."
+    },
+    {
+      "name": "Модернизация приложений",
+      "summary": "Превратите существующие web, mobile, e-commerce, CMS и internal business platforms в масштабируемые продукты."
+    },
+    {
+      "name": "Cloud, DevOps и QA",
+      "summary": "Cloud migration, automated releases, test coverage, delivery governance и operational readiness."
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Discovery",
+      "detail": "Ясность legacy-платформы"
+    },
+    {
+      "label": "Migration",
+      "detail": "Готовность CMS и data transition"
+    },
+    {
+      "label": "Build",
+      "detail": "Уверенность в modern app delivery"
+    },
+    {
+      "label": "QA",
+      "detail": "Regression и release coverage"
+    },
+    {
+      "label": "Cloud",
+      "detail": "Deployment и scale readiness"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Offshorite привнесла структуру в CMS-миграцию с слишком большим числом переменных. Roadmap стал ясен уже на первом workshop.",
+      "name": "Director of Digital Platforms",
+      "meta": "CMS modernization"
+    },
+    {
+      "quote": "Они поняли старую систему, прежде чем предложить rebuild. Это сделало план модернизации убедительным.",
+      "name": "IT Director",
+      "meta": "Legacy application rebuild"
+    },
+    {
+      "quote": "Mobile-план охватил product flow, APIs, testing и launch readiness. Это выглядело как единый connected delivery track.",
+      "name": "Product Owner",
+      "meta": "Mobile application"
+    },
+    {
+      "quote": "AI proof of concept автоматизировал реальный support workflow вместо погони за hype.",
+      "name": "Customer Experience Lead",
+      "meta": "AI automation"
+    },
+    {
+      "quote": "QA-процесс выявил edge cases до release и дал stakeholders реальную уверенность.",
+      "name": "Release Manager",
+      "meta": "QA services"
+    },
+    {
+      "quote": "Их API integration work сделала несколько disconnected systems похожими на одну платформу.",
+      "name": "Operations Lead",
+      "meta": "API integration"
+    },
+    {
+      "quote": "Наш deployment process стал repeatable, documented и гораздо менее stressful.",
+      "name": "Engineering Manager",
+      "meta": "DevOps"
+    },
+    {
+      "quote": "Они понимали CMS editors и developers, что упростило adoption финальной платформы.",
+      "name": "Content Operations Manager",
+      "meta": "Digital experience"
+    },
+    {
+      "quote": "Cloud recommendations были практичными, cost-aware и основанными на том, как наш продукт реально работает.",
+      "name": "VP Engineering",
+      "meta": "Cloud architecture"
+    },
+    {
+      "quote": "E-commerce workflow work улучшил checkout clarity и сократил manual operational steps.",
+      "name": "Commercial Systems Lead",
+      "meta": "E-commerce"
+    },
+    {
+      "quote": "Offshorite помогла превратить fragile internal portal в maintainable business platform.",
+      "name": "Business Systems Lead",
+      "meta": "Portal modernization"
+    },
+    {
+      "quote": "Они перевели technical tradeoffs в решения, которые leadership могла реально принять.",
+      "name": "COO",
+      "meta": "Technical leadership"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Legacy CMS на headless платформу опыта",
+      "type": "CMS Migration",
+      "summary": "Сопоставили legacy-контент, мигрировали структурированные страницы, перестроили редакторские workflow, сохранили redirects и запустили API-first content model."
+    },
+    {
+      "title": "Модернизация внутреннего портала",
+      "type": "Custom Web App",
+      "summary": "Перестроили устаревший бизнес-портал на React с secure APIs, role-based dashboards, reporting, document workflows и automated releases."
+    },
+    {
+      "title": "Мобильное приложение для полевых операций",
+      "type": "Mobile App",
+      "summary": "Спроектировали cross-platform mobile app с offline sync, push notifications, secure authentication, media capture и backend integration."
+    },
+    {
+      "title": "AI-ассистент знаний для support-команд",
+      "type": "AI Automation",
+      "summary": "Объединили support content, FAQ и внутренние process documents в AI-ассистента с controlled responses и escalation rules."
+    }
+  ],
+  "seo": {
+    "homeTitle": "Offshorite | Офшорные IT-эксперты для цифровой трансформации",
+    "homeDescription": "Offshorite помогает компаниям трансформировать legacy-платформы, мигрировать CMS, перестраивать web- и mobile-приложения и внедрять облачную доставку с ИИ.",
+    "homeKeywords": "офшорные IT-эксперты, софтверная компания Реджайна, цифровая трансформация, модернизация legacy, миграция CMS, мобильная разработка",
+    "aboutTitle": "Об Offshorite | Офшорные IT-эксперты в Реджайне, Канада",
+    "aboutDescription": "Узнайте, как Offshorite из Реджайны, Канада, помогает модернизировать legacy-платформы, мигрировать CMS, перестраивать приложения и поставлять cloud-ready системы.",
+    "servicesTitle": "Услуги | Цифровая трансформация Offshorite",
+    "servicesDescription": "Изучите услуги Offshorite: миграция CMS, модернизация приложений, автоматизация ИИ, mobile, cloud, QA, API и DevOps.",
+    "contactTitle": "Связаться с Offshorite | Реджайна, Канада",
+    "contactDescription": "Свяжитесь с Offshorite в Реджайне, Канада, чтобы обсудить модернизацию legacy, миграцию CMS, разработку приложений, ИИ, cloud, QA или mobile.",
+    "notFoundTitle": "Страница не найдена | Offshorite",
+    "notFoundDescription": "Запрошенная страница Offshorite не найдена.",
+    "serviceTitle": "{service} | Offshorite",
+    "serviceDescriptionSuffix": "Offshorite предоставляет офшорную IT-экспертизу для цифровой трансформации и модернизации legacy.",
+    "serviceNotFoundDescription": "Запрошенная страница услуги Offshorite не найдена.",
+    "cmsPlatformTitle": "{platform} | CMS-услуги Offshorite",
+    "cmsPlatformDescriptionSuffix": "Offshorite поддерживает разработку CMS, модернизацию и миграцию CMS-to-CMS.",
+    "cmsNotFoundDescription": "Запрошенная CMS-страница Offshorite не найдена.",
+    "ogImageAlt": "Offshorite офшорные IT-эксперты для цифровой трансформации"
+  }
+}

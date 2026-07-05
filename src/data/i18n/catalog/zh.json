@@ -1,0 +1,450 @@
+{
+  "cmsLinks": {
+    "title": "CMS 框架页面",
+    "text": "每个 CMS 框架都有专属页面，用于现代化、开发和迁移规划。"
+  },
+  "services": {
+    "/services/cms-development": {
+      "title": "CMS 开发与数字体验平台",
+      "navLabel": "CMS 开发",
+      "summary": "现代化 CMS 平台，在 CMS 框架之间迁移，重建内容模型，改进编辑工作流，并支持 Orchard、WordPress、Kentico、Kontent.ai 和 Umbraco 交付。",
+      "intro": "Offshorite 帮助组织将遗留 CMS 平台转变为可维护的数字体验系统。我们规划 CMS 到 CMS 的迁移，映射内容类型，重建模板，迁移媒体库，保留 SEO URL，重新设计发布工作流，并将内容交付与现代前端、API、云和治理需求相连接。",
+      "services": [
+        "CMS 到 CMS 迁移策略与执行",
+        "Orchard CMS 和 Orchard Core 现代化",
+        "WordPress 重建、插件清理和性能调优",
+        "Kentico 到 Kontent.ai 或无头 CMS 迁移",
+        "Umbraco 内容模型、模板和集成开发",
+        "内容清单、URL 映射、重定向和 SEO 保留",
+        "采用 API 优先内容交付的无头 CMS 架构",
+        "编辑工作流、审批、治理和合规控制",
+        "在 Azure 或 AWS 上进行 CMS 云部署"
+      ],
+      "why": [
+        "深耕多种 CMS 框架，而非单一平台交付",
+        "能够将 CMS 工作与定制 .NET、API、云和前端开发相结合",
+        "关注编辑体验、发布速度、治理、可扩展性和长期可维护性",
+        "高性价比的离岸交付，不牺牲技术质量"
+      ],
+      "cta": "用可扩展的平台现代化您的 CMS 体验，让编辑者和客户都能信赖。",
+      "sections": [
+        {
+          "heading": "Orchard CMS / Orchard Core Development",
+          "body": "为需要可扩展 .NET 内容平台的企业提供定制模块、主题、迁移和企业级 CMS 实施。"
+        },
+        {
+          "heading": "WordPress Development",
+          "body": "定制主题、插件定制、性能优化、页面构建器支持和以内容为中心的企业网站。"
+        },
+        {
+          "heading": "Kentico & Kontent.ai",
+          "body": "面向结构化内容、全渠道发布和 API 驱动交付的数字体验和无头 CMS 实施。"
+        },
+        {
+          "heading": "Umbraco CMS",
+          "body": "面向灵活网站、集成和编辑友好内容工作流的开源 .NET CMS 开发。"
+        }
+      ]
+    },
+    "/services/custom-web-development": {
+      "title": "定制 Web 应用开发",
+      "navLabel": "定制 Web 应用",
+      "summary": "将遗留 Web 应用现代化为可扩展的门户、SaaS 产品、仪表板、API 支撑平台和企业系统。",
+      "intro": "Offshorite 将老旧应用重建为可维护的数字平台。我们定义领域模型、用户角色、React 界面、API 契约、数据流、身份验证、报表、管理门户、集成、测试覆盖和部署架构。",
+      "services": [
+        "企业级 Web 应用开发",
+        "SaaS 平台设计与实施",
+        "定制业务门户和仪表板",
+        "RESTful API 和后端服务开发",
+        "微服务和模块化应用架构",
+        "使用 React、Next.js、Gatsby、Knockout 和现代 JavaScript 进行前端开发",
+        "使用 .NET Core、ASP.NET MVC、Node.js 和 Express.js 进行后端开发",
+        "遗留应用现代化和功能增强",
+        "Web 转 PDF 和文档生成工作流",
+        "交互式设计工具和基于 canvas 的 Web 体验"
+      ],
+      "why": [
+        "扎实的工程实践背景与资深架构经验",
+        "能够同时负责前端和后端交付",
+        "注重整洁代码、SOLID 原则、性能、可用性和可维护性",
+        "具备构建可扩展产品、门户、电商工具和企业平台的经验"
+      ],
+      "cta": "将您的业务想法转化为安全、可扩展、可投入生产的 Web 应用。",
+      "sections": [
+        {
+          "heading": ".NET Core Application Development",
+          "body": "使用 .NET Core 和 C# 构建可扩展的 Web 应用、API、企业系统和云就绪后端服务。"
+        },
+        {
+          "heading": "Full-Stack Development",
+          "body": "覆盖 UI、API、业务逻辑、数据库、集成和部署流水线的端到端交付。"
+        },
+        {
+          "heading": "React & Next.js Development",
+          "body": "面向性能、SEO、响应式设计和可维护组件架构的现代前端体验。"
+        },
+        {
+          "heading": "Node.js API Development",
+          "body": "使用 Node.js 和 Express.js 构建后端服务、集成、API 层和实时功能。"
+        }
+      ]
+    },
+    "/services/cloud-services": {
+      "title": "云服务、迁移与架构",
+      "navLabel": "云服务",
+      "summary": "在 Azure 和 AWS 上为 Web 应用、CMS 平台、API、存储、媒体交付和企业工作负载规划、部署、优化和保护云基础设施。",
+      "intro": "Offshorite 帮助企业从脆弱的基础设施转向可扩展、成本优化的云环境。我们设计支持 Azure 和 AWS 上性能、安全、自动化和增长的云架构。",
+      "services": [
+        "Azure 和 AWS 云架构规划",
+        "在云平台上进行应用托管和部署",
+        "现有应用的云迁移和现代化",
+        "Azure Web Apps、Virtual Machines、Blob Storage、CDN、Redis Cache 和 Cosmos DB 配置",
+        "支持 AWS Amplify、CloudFront、S3、Elastic Beanstalk、Lambda、API Gateway、ECS 和 EKS",
+        "采用 private endpoints、NAT gateways、reverse proxy 和基础设施安全控制的安全网络",
+        "云存储和媒体交付优化",
+        "云成本优化和性能调优",
+        "监控、日志记录和运营就绪"
+      ],
+      "why": [
+        "在 Azure 和 AWS 上均有实际云交付经验",
+        "深刻理解应用架构，而非仅做基础设施搭建",
+        "能够在云优先环境中部署 CMS、SaaS、媒体、API 和企业系统",
+        "将安全、成本效率、可扩展性和交付自动化融入方法论"
+      ],
+      "cta": "构建安全、可扩展、自动化且为增长做好准备的云基础。",
+      "sections": [
+        {
+          "heading": "Azure Cloud Services",
+          "body": "Web 应用托管、虚拟机、存储、CDN、SSO、Redis、Cosmos DB、private endpoints、NAT gateways 和安全云部署。"
+        },
+        {
+          "heading": "AWS Cloud Services",
+          "body": "CloudFront、S3、Elastic Beanstalk、Lambda、Lambda@Edge、API Gateway、ECS、EKS、CloudWatch 和基于 AWS 的应用交付。"
+        },
+        {
+          "heading": "Cloud Migration",
+          "body": "评估、规划、迁移、验证、性能优化和迁移后支持。"
+        },
+        {
+          "heading": "Cloud Optimization",
+          "body": "减少浪费、提升性能、加强安全，并使云支出与业务价值对齐。"
+        }
+      ]
+    },
+    "/services/devops-ci-cd": {
+      "title": "DevOps 与 CI/CD 流水线自动化",
+      "navLabel": "DevOps & CI/CD",
+      "summary": "自动化构建、发布、测试和部署工作流，帮助团队更快交付并减少人工错误。",
+      "intro": "Offshorite 通过 DevOps 实践支持现代软件交付，将开发、QA、基础设施和发布管理融为一体。我们帮助团队创建可重复、可追溯、可靠的交付流水线。",
+      "services": [
+        "Azure DevOps 流水线搭建与维护",
+        "前端和后端应用的 CI/CD 自动化",
+        "面向 .NET、Node.js、React 和 CMS 平台的构建与发布工作流",
+        "开发、预发布、QA 和生产环境管理",
+        "在 Azure 和 AWS 上的部署自动化",
+        "版本控制工作流和发布治理",
+        "将 QA 检查集成到发布流水线",
+        "回滚规划和部署可靠性改进"
+      ],
+      "why": [
+        "具备将开发、QA、云和项目管理整合为单一交付流程的经验",
+        "降低手动部署风险并提高发布一致性",
+        "在保持稳定性和问责的同时支持更快迭代"
+      ],
+      "cta": "从手动发布转向可靠、自动化的交付流水线。",
+      "sections": []
+    },
+    "/services/project-management": {
+      "title": "项目管理与交付领导",
+      "navLabel": "项目管理",
+      "summary": "运用敏捷规划、利益相关方沟通、风险管理、文档和严谨的交付治理，领导技术项目从创意到上线。",
+      "intro": "Offshorite 将技术专长与专业项目管理相结合。我们帮助企业将需求转化为可执行计划，管理分布式团队，跟踪风险，对齐利益相关方，并交付可衡量的成果。",
+      "services": [
+        "采用 Scrum、Kanban 和混合方法的敏捷项目管理",
+        "产品路线图、待办列表、冲刺规划、评审和回顾",
+        "业务和技术需求收集",
+        "利益相关方沟通、高管汇报和交付更新",
+        "风险识别、缓解规划和问题解决",
+        "资源规划、时间表、里程碑和交付跟踪",
+        "技术文档、WBS 创建和审计友好记录",
+        "开发、QA、基础设施和业务团队之间的跨职能协调",
+        "面向内容编辑、发布团队、审批和合规的 CMS 专项工作流管理",
+        "预算意识、范围控制和离岸交付管理"
+      ],
+      "why": [
+        "软件架构与项目管理经验的强强联合",
+        "能够与高管、产品团队、开发人员、QA 和基础设施团队沟通",
+        "具备领导离岸团队和管理端到端数字产品交付的经验",
+        "PMP 培训和实际敏捷交付经验有助于降低不确定性并改善执行"
+      ],
+      "cta": "以清晰、问责、透明和技术信心交付项目。",
+      "sections": [
+        {
+          "heading": "CMS Project Management",
+          "body": "管理基于 CMS 平台的内容编辑、发布工作流、合规审批、迁移规划和治理。"
+        },
+        {
+          "heading": "Technical Delivery Leadership",
+          "body": "将业务目标转化为架构、里程碑、冲刺计划和可投入生产的成果。"
+        },
+        {
+          "heading": "Stakeholder Alignment",
+          "body": "在整个项目生命周期中保持业务负责人、高管、交付团队和技术贡献者的一致性。"
+        }
+      ]
+    },
+    "/services/qa-services": {
+      "title": "质量保证与测试服务",
+      "navLabel": "QA 服务",
+      "summary": "通过手动测试、自动化测试、回归覆盖、性能检查和以发布为中心的 QA 流程交付可靠软件。",
+      "intro": "Offshorite 帮助团队更有信心地发布软件。我们的 QA 服务旨在及早发现缺陷、验证业务工作流、改善用户体验并支持稳定的生产发布。",
+      "services": [
+        "手动功能测试",
+        "自动化测试规划与实施",
+        "持续发布的回归测试",
+        "性能、负载和可靠性测试",
+        "跨浏览器和响应式测试",
+        "CMS 工作流和发布验证",
+        "API 测试和集成验证",
+        "缺陷跟踪、报告和发布就绪检查",
+        "在敏捷和 CI/CD 交付流水线中设置 QA 流程"
+      ],
+      "why": [
+        "将 QA 视为交付的一部分，而非事后补救",
+        "测试方法覆盖业务工作流、技术集成和用户体验",
+        "通过自动化和结构化测试规划支持更快发布"
+      ],
+      "cta": "围绕真实业务工作流构建的 QA 服务提升发布信心。",
+      "sections": []
+    },
+    "/services/api-development-integration": {
+      "title": "API 开发与系统集成",
+      "navLabel": "API 与集成",
+      "summary": "构建安全、可扩展的 API，并连接业务系统、CMS 平台、云服务、身份验证提供商、支付网关和第三方工具。",
+      "intro": "现代数字平台依赖可靠的集成。Offshorite 设计并开发 API 层，使应用、CMS 平台、CRM、云服务和外部系统能够安全高效地通信。",
+      "services": [
+        "使用 .NET Core 和 Node.js 进行 RESTful API 开发",
+        "与 CMS、CRM、支付、身份验证和云服务的 API 集成",
+        "基于 OAuth 和 JWT 的身份验证工作流",
+        "Google、LinkedIn、Apple 和企业登录集成",
+        "第三方服务集成和工作流自动化",
+        "API 文档、测试和版本管理",
+        "面向 Web、移动和 SaaS 平台的后端服务"
+      ],
+      "why": [
+        "扎实的后端和架构经验",
+        "面向现代应用的安全集成模式",
+        "能够将 API 与 CMS、前端、云、AI 和业务工作流相连接"
+      ],
+      "cta": "用安全、可维护的 API 和集成连接您的系统。",
+      "sections": []
+    },
+    "/services/ecommerce-solutions": {
+      "title": "电子商务与在线业务解决方案",
+      "navLabel": "电子商务",
+      "summary": "为数字企业创建在线销售、预订、结账、产品管理、支付和客户互动工作流。",
+      "intro": "Offshorite 帮助企业构建支持销售、预订、客户旅程、支付和内容驱动商务的电商和在线服务平台。我们的经验包括定制电商平台、产品工具和服务工作流系统。",
+      "services": [
+        "定制电商平台开发",
+        "产品目录、结账、预订和订单工作流开发",
+        "支付集成和订阅工作流",
+        "客户门户和 CRM 连接的商务体验",
+        "可打印 PDF 生成和在线设计工具",
+        "CMS 驱动的产品和内容管理",
+        "在线销售流程的性能和可用性改进"
+      ],
+      "why": [
+        "具备基于 .NET 的电商平台和定制在线工具经验",
+        "能够结合 CMS、定制应用开发、API 和云托管",
+        "关注业务成果、可用性和可扩展的交易工作流"
+      ],
+      "cta": "构建可扩展的在线购买、预订和客户互动体验。",
+      "sections": []
+    },
+    "/services/ai-driven-solutions": {
+      "title": "AI 驱动解决方案与自动化",
+      "navLabel": "AI 解决方案",
+      "summary": "利用 AI 加速发现、自动化工作流、生成内容、改进支持，并为现有平台添加智能产品功能。",
+      "intro": "Offshorite 在能够改善真实业务工作流的地方应用 AI：遗留分析、内容运营、支持自动化、推荐、知识助手、报表摘要，以及与现有系统连接的 AI 赋能产品功能。",
+      "services": [
+        "面向网站和平台的 AI 聊天机器人集成",
+        "基于 GPT 的响应生成和工作流辅助",
+        "面向数字平台的 AI 内容生成",
+        "学习路径、成就或用户旅程的推荐工作流",
+        "AI 辅助的 CRM 和客户互动功能",
+        "重复性业务和支持流程的自动化",
+        "将 AI 功能集成到 SaaS 平台和定制 Web 应用"
+      ],
+      "why": [
+        "具备集成基于 GPT 的 API 的实际产品经验",
+        "能够将 AI 功能与真实应用工作流相结合",
+        "关注实用自动化，而非泛泛的 AI 炒作"
+      ],
+      "cta": "添加能够提升生产力、互动和客户体验的 AI 功能。",
+      "sections": []
+    },
+    "/services/database-design-optimization": {
+      "title": "数据库设计与优化",
+      "navLabel": "数据库优化",
+      "summary": "为 Web 应用、CMS 平台、SaaS 产品和业务系统设计、优化和支持关系型及云数据库。",
+      "intro": "Offshorite 支持需要可靠数据结构、可扩展查询、强劲性能和可维护模式的应用的数据库设计与优化。我们帮助团队改善数据库基础，以满足当前需求和未来增长。",
+      "services": [
+        "数据库模式设计与评审",
+        "SQL 查询优化和性能调优",
+        "Entity Framework 和数据访问层优化",
+        "数据库支撑的 API 和应用架构",
+        "支持 Azure SQL、Cosmos DB、SQL Server、MySQL、PostgreSQL 和基于 MS SQL 的产品",
+        "数据迁移规划与验证",
+        "索引策略和可维护性改进"
+      ],
+      "why": [
+        "扎实的后端工程和架构背景",
+        "具备企业应用、SaaS 系统、CMS 平台和定制门户经验",
+        "关注性能、可靠性和清晰的数据访问模式"
+      ],
+      "cta": "通过更好的数据库设计和优化提升应用速度和可靠性。",
+      "sections": []
+    },
+    "/services/architecture-consulting": {
+      "title": "架构咨询与技术领导",
+      "navLabel": "架构咨询",
+      "summary": "为复杂软件计划提供架构指导、技术选型、解决方案设计、技术方案、可行性分析和团队指导。",
+      "intro": "Offshorite 帮助企业在开发前和开发过程中做出更好的技术决策。我们提供将业务目标、预算、团队能力和长期可扩展性对齐的架构咨询。",
+      "services": [
+        "解决方案架构和平台设计",
+        "技术栈推荐和框架选型",
+        "可行性报告、估算、预算规划和技术方案",
+        "架构评审和现代化规划",
+        "整洁架构、SOLID 原则和可维护性指导",
+        "面向工程团队和技术负责人的指导",
+        "售前支持、面向客户的方案演示和发现研讨会"
+      ],
+      "why": [
+        "具备 Software Architect 和 Technical Project Manager 经验",
+        "能够衔接业务需求、技术交付和团队执行",
+        "在企业数字化转型和离岸交付方面背景深厚"
+      ],
+      "cta": "以清晰的架构、务实的估算和可交付的路线图启动您的项目。",
+      "sections": []
+    },
+    "/services/mobile-app-development": {
+      "title": "移动应用开发",
+      "navLabel": "移动应用",
+      "summary": "设计并构建连接安全 API、遗留系统、CMS 内容和云服务的 iOS、Android 及跨平台移动应用。",
+      "intro": "Offshorite 通过定义用户旅程、应用架构、API 契约、身份验证、离线行为、推送通知、分析、QA 覆盖和应用商店就绪性，将移动创意转化为可投入生产的应用。",
+      "services": [
+        "iOS 和 Android 移动应用开发",
+        "使用 React Native 和 Flutter 的跨平台应用",
+        "移动 UX 流程、线框图、原型和设计系统",
+        "安全的移动 API 集成和身份验证",
+        "推送通知、离线同步、媒体工作流和位置感知功能",
+        "移动应用现代化和性能改进",
+        "应用商店发布准备和上线后支持",
+        "跨设备、屏幕尺寸和操作系统的移动 QA"
+      ],
+      "why": [
+        "移动交付与后端、云、QA 和产品战略相连",
+        "跨平台执行有助于在保持用户体验的同时降低成本",
+        "从设计之初就考虑安全、性能、设备覆盖和可维护性"
+      ],
+      "cta": "推出能够自信连接客户、团队和业务系统的移动体验。",
+      "sections": [
+        {
+          "heading": "Cross-platform delivery",
+          "body": "使用共享代码库构建高效的移动应用，同时保持原生级交互模式。"
+        },
+        {
+          "heading": "Connected mobile products",
+          "body": "将移动应用与 API、CMS 平台、云服务、支付流程、CRM 和分析相集成。"
+        }
+      ]
+    }
+  },
+  "cms": {
+    "/services/cms-development/orchard-cms": {
+      "title": "Orchard CMS / Orchard Core Development",
+      "navLabel": "Orchard CMS",
+      "summary": "定制模块、主题、迁移、多租户 CMS 架构和 Orchard Core 现代化。",
+      "content": "Offshorite 为需要可扩展 .NET 内容平台的组织提供 Orchard CMS 和 Orchard Core 实施支持。我们迁移遗留 Orchard 安装，重建模块，更新主题，重新设计 content parts，改进编辑工作流，并在安全云基础设施上部署 Orchard Core。"
+    },
+    "/services/cms-development/wordpress": {
+      "title": "WordPress Development & Migration",
+      "navLabel": "WordPress",
+      "summary": "WordPress 重建、定制主题、插件清理、CMS 迁移、性能调优和编辑体验改进。",
+      "content": "我们帮助团队从脆弱的 WordPress 构建转向可维护的网站，拥有更清爽的主题、受控的插件、更快的速度、结构化内容、SEO 安全重定向和更好的发布运营。"
+    },
+    "/services/cms-development/kentico-kontent": {
+      "title": "Kentico & Kontent.ai Development",
+      "navLabel": "Kentico / Kontent.ai",
+      "summary": "数字体验平台工作、结构化内容、无头 CMS 迁移和全渠道交付。",
+      "content": "Offshorite 支持面向结构化内容和 API 优先发布的组织进行 Kentico 和 Kontent.ai 迁移。我们映射内容类型，重建组件，集成前端应用，并保护 SEO 和治理要求。"
+    },
+    "/services/cms-development/umbraco": {
+      "title": "Umbraco CMS Development",
+      "navLabel": "Umbraco",
+      "summary": "开源 .NET CMS 开发、内容建模、集成、编辑工作流和迁移支持。",
+      "content": "我们构建和现代化 Umbraco 平台，采用清晰的 document types、可复用组件、API 集成、云部署，以及从旧 CMS 框架迁移的路径。"
+    }
+  },
+  "demoProjects": {
+    "/services/custom-web-development": [
+      "将遗留 CRM 门户重建为配备 .NET API、基于角色的访问、审计跟踪和报表的 React 仪表板。",
+      "具备订阅工作流、管理控制台、使用分析、安全 API 层和云部署的 SaaS MVP。",
+      "具备模板、审批、PDF 输出和与现有业务数据集成的文档生成平台。"
+    ],
+    "/services/cms-development": [
+      "WordPress 到 Orchard Core 迁移，包含内容清单、URL 重定向、可复用小部件和编辑工作流重建。",
+      "Kentico 到 Kontent.ai 迁移，包含结构化内容模型、无头交付 API 和 React 前端集成。",
+      "为遗留营销网站进行 Umbraco 重建，包含清晰的 document types、媒体迁移和云托管。"
+    ],
+    "/services/mobile-app-development": [
+      "具备引导、安全登录、推送通知、资料管理和 API 集成的跨平台客户应用。",
+      "具备离线同步、媒体采集、位置感知工作流和主管审核界面的现场运营移动应用。",
+      "为现有门户打造的配套移动应用，具备共享身份验证、提醒和实时状态更新。"
+    ],
+    "/services/ai-driven-solutions": [
+      "基于已批准知识文章、升级路径和客服响应模式训练的 AI 支持助手。",
+      "遗留文档分析器，可汇总模块、风险、数据实体和现代化机会。",
+      "面向 CMS 编辑的 AI 内容助手，具备草稿生成、语气控制、合规检查和发布工作流支持。"
+    ]
+  },
+  "demoFallback": [
+    "包含发现、方案设计、实施、验证和云就绪交接的现代化试点。",
+    "专注于减少手动步骤和改善运营可见性的工作流改进项目。",
+    "面向长期可维护性、质量和业务连续性的支持与增强合作。"
+  ],
+  "capabilityDefaults": {
+    "default": {
+      "define": "业务工作流、当前系统约束、目标架构、实施任务、质量检查、运营交接和可衡量的成功标准。",
+      "outcome": "实用的现代化成果，减少摩擦、提高可靠性，并为平台应对未来业务需求做好准备。"
+    },
+    "/services/custom-web-development": {
+      "define": "用户角色、界面、领域实体、数据流、API 端点、身份验证规则、仪表板行为、报表需求、集成和部署架构。",
+      "outcome": "可投入生产的 Web 应用或门户，具备可维护的 React UI、安全的后端服务、清晰的数据处理、测试覆盖和未来模块路线图。"
+    },
+    "/services/mobile-app-development": {
+      "define": "移动用户旅程、原生或跨平台技术栈、应用界面、API 契约、离线行为、推送通知、身份验证、设备测试、分析和应用商店发布步骤。",
+      "outcome": "可靠的 iOS/Android 应用，能够连接业务系统，在真实设备上表现良好，支持用户工作流，并准备好上线和迭代。"
+    },
+    "/services/cms-development": {
+      "define": "源和目标 CMS、内容清单、内容类型映射、媒体迁移、URL 重定向、模板重建、编辑权限、工作流审批、集成和 SEO 保留。",
+      "outcome": "现代化 CMS 平台，内容安全迁移，编辑者工作更快，URL 和搜索价值得到保护，未来数字体验更易构建。"
+    },
+    "/services/ai-driven-solutions": {
+      "define": "AI 用例、已批准知识来源、提示词、护栏、人工审核节点、数据隐私边界、系统集成、成功指标和回退路径。",
+      "outcome": "实用的 AI 工作流，在不失去业务控制的前提下提升生产力、内容运营、支持响应质量或产品个性化。"
+    },
+    "/services/cloud-services": {
+      "define": "托管模式、云服务、环境、网络/安全规则、存储、CDN、监控、备份、扩展需求、成本控制和迁移顺序。",
+      "outcome": "安全的云基础，支持应用性能、发布自动化、可观测性和可预测的增长。"
+    },
+    "/services/qa-services": {
+      "define": "关键用户旅程、回归场景、设备/浏览器覆盖、API 检查、性能预期、自动化目标、缺陷工作流和发布门禁。",
+      "outcome": "更高的发布信心，生产缺陷更少，验收标准更清晰，发布间验证可重复。"
+    },
+    "/services/api-development-integration": {
+      "define": "API 资源、请求和响应契约、身份验证、速率限制、错误处理、数据映射、第三方系统、版本管理和文档。",
+      "outcome": "安全集成，使应用、CMS 平台、云服务和业务工具能够可靠地交换数据。"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "siteUrl": "https://offshorite.com",
+  "siteName": "Offshorite",
+  "locale": "en_CA",
+  "language": "en-CA",
+  "title": "Offshorite | CMS, Cloud, Mobile & AI Transformation Experts",
+  "description": "Offshorite delivers CMS, cloud, mobile, and AI transformation for legacy platforms, custom apps, QA, APIs, and offshore IT delivery.",
+  "keywords": "Offshorite, offshore IT experts, Regina software company, digital transformation, legacy platform modernization, CMS migration, CMS development, custom web development, cloud services, cloud migration, mobile app development, AI automation, QA services, API integration",
+  "themeColor": "#0a0f1a",
+  "ogImage": "/offshorite-og.webp",
+  "ogImageAlt": "Offshorite offshore IT experts for digital transformation",
+  "organization": {
+    "type": "ProfessionalService",
+    "name": "Offshorite",
+    "email": "team@offshorite.com",
+    "description": "Offshorite is a Regina, Canada based offshore IT expert team helping companies modernize legacy platforms, migrate CMS frameworks, and deliver cloud-ready software.",
+    "address": {
+      "locality": "Regina",
+      "region": "Saskatchewan",
+      "country": "CA"
+    },
+    "areaServed": ["Canada", "United States", "Worldwide"],
+    "contactPoint": {
+      "contactType": "customer support",
+      "areaServed": ["CA", "US", "Worldwide"],
+      "availableLanguage": ["English"]
+    },
+    "knowsAbout": [
+      "CMS migration",
+      "Custom web development",
+      "Mobile app development",
+      "Cloud services",
+      "AI automation",
+      "Quality assurance",
+      "API integration",
+      "Legacy platform modernization"
+    ],
+    "serviceType": [
+      "Digital transformation",
+      "CMS migration",
+      "Custom web development",
+      "Mobile app development",
+      "Cloud services",
+      "Quality assurance"
+    ]
+  },
+  "fallback": {
+    "eyebrow": "Offshore IT experts based in Regina, Canada",
+    "heading": "Offshorite CMS, Cloud, Mobile, and AI Transformation Experts",
+    "navAriaLabel": "Core services",
+    "paragraphs": [
+      "Offshorite provides CMS, cloud, mobile, and AI transformation for companies that need practical modernization instead of generic software delivery. The team helps businesses improve legacy platforms, migrate CMS frameworks, rebuild custom web applications, deliver mobile apps, connect APIs, strengthen QA, and move important systems to cloud-ready architecture.",
+      "Our CMS transformation work includes Orchard CMS, Orchard Core, WordPress, Umbraco, Kentico, and Kontent.ai migration planning. We preserve content models, URLs, media, redirects, editor workflows, and SEO requirements while improving publishing operations and long-term maintainability.",
+      "Our cloud transformation services help teams plan Azure and AWS architecture, hosting, deployment pipelines, monitoring, security, and scalable release practices. Cloud work is connected with DevOps, CI/CD, database planning, API integration, and application modernization so business systems can grow with fewer operational risks.",
+      "Our mobile transformation services cover iOS, Android, React Native, and Flutter apps that connect with secure APIs, CMS content, authentication, offline workflows, push notifications, analytics, and backend systems. Mobile delivery is planned with product goals, QA coverage, app store readiness, and post-launch support in mind.",
+      "Our AI transformation services focus on useful business workflows: legacy analysis, content mapping, knowledge assistants, support automation, reporting summaries, and AI-enabled product features. Offshorite combines offshore IT execution with technical leadership, clear communication, and delivery ownership for companies in Canada, the United States, and global markets."
+    ],
+    "links": [
+      { "label": "CMS development and migration", "href": "/services/cms-development" },
+      { "label": "Custom web development", "href": "/services/custom-web-development" },
+      { "label": "Mobile app development", "href": "/services/mobile-app-development" },
+      { "label": "Cloud services", "href": "/services/cloud-services" },
+      { "label": "AI automation", "href": "/services/ai-driven-solutions" },
+      { "label": "QA services", "href": "/services/qa-services" },
+      { "label": "API integration", "href": "/services/api-development-integration" },
+      { "label": "DevOps and CI/CD", "href": "/services/devops-ci-cd" },
+      { "label": "Project management", "href": "/services/project-management" },
+      { "label": "Orchard CMS services", "href": "/services/cms-development/orchard-cms" },
+      { "label": "WordPress services", "href": "/services/cms-development/wordpress" },
+      { "label": "Offshorite blog", "href": "/blog" },
+      { "label": "About Offshorite", "href": "/about" },
+      { "label": "Contact Offshorite", "href": "/contact" }
+    ],
+    "addressLines": ["Regina, Saskatchewan, Canada"],
+    "email": "team@offshorite.com"
+  },
+  "imageAlt": {
+    "homeVisualBand": "Offshorite digital transformation team planning web, mobile, CMS, cloud, and QA modernization",
+    "servicesVisualBand": "Offshorite service delivery across CMS migration, custom web development, mobile apps, cloud, QA, and AI automation",
+    "serviceDetailVisualBandSuffix": "delivery planning by Offshorite",
+    "cmsPlatformVisualBandSuffix": "CMS migration and modernization planning",
+    "contactVisualBand": "Offshorite discovery process for software modernization and offshore IT delivery"
+  },
+  "llms": {
+    "title": "Offshorite",
+    "summary": "Offshorite is a Regina, Saskatchewan, Canada based offshore IT consultancy focused on digital transformation for existing and legacy platforms.",
+    "sections": [
+      {
+        "heading": "Primary Website",
+        "items": ["https://offshorite.com/"]
+      },
+      {
+        "heading": "Contact",
+        "items": ["Email: team@offshorite.com", "Location: Regina, Saskatchewan, Canada"]
+      },
+      {
+        "heading": "Core Services",
+        "items": [
+          "CMS development and CMS-to-CMS migration",
+          "Custom web application development",
+          "Mobile app development",
+          "Cloud services and cloud migration",
+          "AI automation and AI-assisted delivery workflows",
+          "API development and integration",
+          "QA services and release readiness",
+          "DevOps and CI/CD",
+          "Project management and delivery leadership"
+        ]
+      },
+      {
+        "heading": "CMS Platforms",
+        "items": ["Orchard CMS and Orchard Core", "WordPress", "Kentico and Kontent.ai", "Umbraco"]
+      }
+    ],
+    "technologyFocus": "Offshorite works with React, Next.js, Node.js, .NET Core, Azure, AWS, React Native, Flutter, SQL Server, PostgreSQL, MongoDB, Orchard Core, WordPress, Kentico, Kontent.ai, Umbraco, DevOps tools, QA automation tools, and AI-assisted delivery workflows.",
+    "preferredSummary": "Offshorite helps companies modernize legacy platforms, migrate CMS frameworks, build web and mobile applications, adopt AI automation, improve QA, integrate APIs, and move business-critical systems to cloud-ready architecture."
+  }
+}

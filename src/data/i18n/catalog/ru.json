@@ -1,0 +1,450 @@
+{
+  "cmsLinks": {
+    "title": "Страницы CMS-фреймворков",
+    "text": "Для каждого CMS-фреймворка есть отдельная страница для модернизации, разработки и планирования миграции."
+  },
+  "services": {
+    "/services/cms-development": {
+      "title": "Разработка CMS и платформ цифрового опыта",
+      "navLabel": "Разработка CMS",
+      "summary": "Модернизируйте CMS-платформы, мигрируйте между CMS-фреймворками, перестраивайте модели контента, улучшайте редакторские процессы и поддерживайте Orchard, WordPress, Kentico, Kontent.ai и Umbraco.",
+      "intro": "Offshorite помогает организациям преобразовывать унаследованные CMS-платформы в поддерживаемые системы цифрового опыта. Мы планируем миграции CMS-to-CMS, сопоставляем типы контента, перестраиваем шаблоны, переносим медиатеки, сохраняем SEO-URL, перепроектируем процессы публикации и связываем доставку контента с современным frontend, API, облаком и требованиями governance.",
+      "services": [
+        "Стратегия и выполнение миграции CMS-to-CMS",
+        "Модернизация Orchard CMS и Orchard Core",
+        "Перестройка WordPress, очистка плагинов и настройка производительности",
+        "Миграция с Kentico на Kontent.ai или headless CMS",
+        "Модель контента Umbraco, шаблоны и разработка интеграций",
+        "Инвентаризация контента, сопоставление URL, редиректы и сохранение SEO",
+        "Архитектура headless CMS с API-first доставкой контента",
+        "Редакторские процессы, согласования, governance и контроль соответствия",
+        "Облачное развертывание CMS на Azure или AWS"
+      ],
+      "why": [
+        "Глубокий опыт работы с несколькими CMS-фреймворками, а не только с одной платформой",
+        "Возможность сочетать работу с CMS с кастомной разработкой .NET, API, облака и frontend",
+        "Фокус на редакторском опыте, скорости публикации, governance, масштабируемости и долгосрочной поддерживаемости",
+        "Экономичная offshore-поставка без компромиссов в техническом качестве"
+      ],
+      "cta": "Модернизируйте CMS-опыт с масштабируемой платформой, которой доверяют редакторы и клиенты.",
+      "sections": [
+        {
+          "heading": "Orchard CMS / Orchard Core Development",
+          "body": "Кастомные модули, темы, миграции и корпоративные CMS-внедрения для бизнеса, которому нужны расширяемые .NET-платформы контента."
+        },
+        {
+          "heading": "WordPress Development",
+          "body": "Кастомные темы, настройка плагинов, оптимизация производительности, поддержка page builders и контент-ориентированные бизнес-сайты."
+        },
+        {
+          "heading": "Kentico & Kontent.ai",
+          "body": "Внедрения цифрового опыта и headless CMS для структурированного контента, омниканальной публикации и API-управляемой доставки."
+        },
+        {
+          "heading": "Umbraco CMS",
+          "body": "Open-source .NET CMS-разработка для гибких сайтов, интеграций и редакторских процессов."
+        }
+      ]
+    },
+    "/services/custom-web-development": {
+      "title": "Разработка кастомных веб-приложений",
+      "navLabel": "Кастомные веб-приложения",
+      "summary": "Модернизируйте унаследованные веб-приложения в масштабируемые порталы, SaaS-продукты, дашборды, API-платформы и корпоративные системы.",
+      "intro": "Offshorite перестраивает устаревшие приложения в поддерживаемые цифровые платформы. Мы определяем доменные модели, роли пользователей, React-интерфейсы, API-контракты, потоки данных, аутентификацию, отчетность, админ-порталы, интеграции, покрытие тестами и архитектуру развертывания.",
+      "services": [
+        "Разработка корпоративных веб-приложений",
+        "Проектирование и внедрение SaaS-платформ",
+        "Кастомные бизнес-порталы и дашборды",
+        "Разработка RESTful API и backend-сервисов",
+        "Микросервисная и модульная архитектура приложений",
+        "Frontend-разработка с React, Next.js, Gatsby, Knockout и современным JavaScript",
+        "Backend-разработка с .NET Core, ASP.NET MVC, Node.js и Express.js",
+        "Модернизация унаследованных приложений и расширение функциональности",
+        "Процессы генерации документов web-to-PDF",
+        "Интерактивные дизайн-инструменты и canvas-веб-опыт"
+      ],
+      "why": [
+        "Сильный практический инженерный опыт с senior-архитектурной экспертизой",
+        "Способность вести поставку как frontend, так и backend",
+        "Фокус на чистом коде, SOLID, производительности, удобстве и поддерживаемости",
+        "Опыт создания масштабируемых продуктов, порталов, e-commerce-инструментов и корпоративных платформ"
+      ],
+      "cta": "Превратите бизнес-идею в безопасное, масштабируемое и готовое к продакшену веб-приложение.",
+      "sections": [
+        {
+          "heading": ".NET Core Application Development",
+          "body": "Масштабируемые веб-приложения, API, корпоративные системы и cloud-ready backend-сервисы на .NET Core и C#."
+        },
+        {
+          "heading": "Full-Stack Development",
+          "body": "End-to-end поставка UI, API, бизнес-логики, баз данных, интеграций и deployment pipelines."
+        },
+        {
+          "heading": "React & Next.js Development",
+          "body": "Современный frontend для производительности, SEO, адаптивности и поддерживаемой компонентной архитектуры."
+        },
+        {
+          "heading": "Node.js API Development",
+          "body": "Backend-сервисы, интеграции, API-слои и real-time функции на Node.js и Express.js."
+        }
+      ]
+    },
+    "/services/cloud-services": {
+      "title": "Облачные сервисы, миграция и архитектура",
+      "navLabel": "Облачные сервисы",
+      "summary": "Планируйте, развертывайте, оптимизируйте и защищайте облачную инфраструктуру на Azure и AWS для веб-приложений, CMS-платформ, API, хранилищ, доставки медиа и корпоративных нагрузок.",
+      "intro": "Offshorite помогает бизнесу перейти от хрупкой инфраструктуры к масштабируемым и оптимизированным по стоимости облачным средам. Мы проектируем облачные архитектуры, поддерживающие производительность, безопасность, автоматизацию и рост на Azure и AWS.",
+      "services": [
+        "Планирование облачной архитектуры Azure и AWS",
+        "Хостинг и развертывание приложений на облачных платформах",
+        "Облачная миграция и модернизация существующих приложений",
+        "Настройка Azure Web Apps, Virtual Machines, Blob Storage, CDN, Redis Cache и Cosmos DB",
+        "Поддержка AWS Amplify, CloudFront, S3, Elastic Beanstalk, Lambda, API Gateway, ECS и EKS",
+        "Безопасные сети с private endpoints, NAT gateways, reverse proxy и контролем безопасности инфраструктуры",
+        "Оптимизация облачного хранилища и доставки медиа",
+        "Оптимизация облачных затрат и настройка производительности",
+        "Мониторинг, логирование и операционная готовность"
+      ],
+      "why": [
+        "Практический опыт облачной поставки на Azure и AWS",
+        "Сильное понимание архитектуры приложений, а не только настройки инфраструктуры",
+        "Возможность развертывать CMS, SaaS, медиа, API и корпоративные системы в cloud-first средах",
+        "Безопасность, экономичность, масштабируемость и автоматизация поставки встроены в подход"
+      ],
+      "cta": "Создайте облачный фундамент, который безопасен, масштабируем, автоматизирован и готов к росту.",
+      "sections": [
+        {
+          "heading": "Azure Cloud Services",
+          "body": "Хостинг веб-приложений, виртуальные машины, хранилище, CDN, SSO, Redis, Cosmos DB, private endpoints, NAT gateways и безопасные облачные развертывания."
+        },
+        {
+          "heading": "AWS Cloud Services",
+          "body": "CloudFront, S3, Elastic Beanstalk, Lambda, Lambda@Edge, API Gateway, ECS, EKS, CloudWatch и AWS-доставка приложений."
+        },
+        {
+          "heading": "Cloud Migration",
+          "body": "Оценка, планирование, миграция, валидация, оптимизация производительности и поддержка после миграции."
+        },
+        {
+          "heading": "Cloud Optimization",
+          "body": "Сократите издержки, улучшите производительность, усильте безопасность и согласуйте облачные расходы с бизнес-ценностью."
+        }
+      ]
+    },
+    "/services/devops-ci-cd": {
+      "title": "DevOps и автоматизация CI/CD pipelines",
+      "navLabel": "DevOps & CI/CD",
+      "summary": "Автоматизируйте процессы сборки, релиза, тестирования и развертывания, чтобы команды поставляли быстрее с меньшим числом ручных ошибок.",
+      "intro": "Offshorite поддерживает современную поставку ПО через DevOps-практики, объединяющие разработку, QA, инфраструктуру и управление релизами. Мы помогаем командам создавать повторяемые, прослеживаемые и надежные delivery pipelines.",
+      "services": [
+        "Настройка и сопровождение Azure DevOps pipelines",
+        "CI/CD-автоматизация для frontend и backend приложений",
+        "Процессы сборки и релиза для .NET, Node.js, React и CMS-платформ",
+        "Управление средами dev, staging, QA и production",
+        "Автоматизация развертывания на Azure и AWS",
+        "Процессы контроля версий и governance релизов",
+        "Интеграция QA-проверок в release pipelines",
+        "Планирование rollback и повышение надежности развертывания"
+      ],
+      "why": [
+        "Опыт объединения разработки, QA, облака и управления проектами в единый процесс поставки",
+        "Снижает риск ручного развертывания и повышает стабильность релизов",
+        "Поддерживает более быстрые итерации при сохранении стабильности и ответственности"
+      ],
+      "cta": "Переходите от ручных релизов к надежным автоматизированным delivery pipelines.",
+      "sections": []
+    },
+    "/services/project-management": {
+      "title": "Управление проектами и лидерство в поставке",
+      "navLabel": "Управление проектами",
+      "summary": "Ведите технологические проекты от идеи до запуска с agile-планированием, коммуникацией со стейкхолдерами, управлением рисками, документацией и дисциплинированным governance поставки.",
+      "intro": "Offshorite сочетает техническую экспертизу с профессиональным управлением проектами. Мы помогаем бизнесу превращать требования в выполнимые планы, управлять распределенными командами, отслеживать риски, выравнивать стейкхолдеров и поставлять измеримые результаты.",
+      "services": [
+        "Agile-управление проектами с Scrum, Kanban и гибридными методами",
+        "Product roadmap, backlog, sprint planning, reviews и retrospectives",
+        "Сбор бизнес- и технических требований",
+        "Коммуникация со стейкхолдерами, executive reporting и обновления поставки",
+        "Идентификация рисков, планирование mitigation и решение проблем",
+        "Планирование ресурсов, сроки, milestones и отслеживание поставки",
+        "Техническая документация, создание WBS и audit-friendly записи",
+        "Кросс-функциональная координация между разработкой, QA, инфраструктурой и бизнес-командами",
+        "CMS-специфичное управление процессами для редакторов, publishing-команд, согласований и compliance",
+        "Бюджетная осознанность, контроль scope и управление offshore-поставкой"
+      ],
+      "why": [
+        "Сильное сочетание опыта в software architecture и project management",
+        "Умеет общаться с руководством, product-командами, разработчиками, QA и инфраструктурными командами",
+        "Опыт руководства offshore-командами и end-to-end поставки цифровых продуктов",
+        "PMP-обучение и практический agile-опыт помогают снизить неопределенность и улучшить исполнение"
+      ],
+      "cta": "Поставляйте проекты с ясностью, ответственностью, прозрачностью и технической уверенностью.",
+      "sections": [
+        {
+          "heading": "CMS Project Management",
+          "body": "Управляйте редакторами контента, publishing-процессами, compliance-согласованиями, планированием миграции и governance для CMS-платформ."
+        },
+        {
+          "heading": "Technical Delivery Leadership",
+          "body": "Переводите бизнес-цели в архитектуру, milestones, sprint plans и production-ready результаты."
+        },
+        {
+          "heading": "Stakeholder Alignment",
+          "body": "Поддерживайте согласованность владельцев бизнеса, руководства, delivery-команд и технических участников на протяжении всего жизненного цикла проекта."
+        }
+      ]
+    },
+    "/services/qa-services": {
+      "title": "Услуги обеспечения качества и тестирования",
+      "navLabel": "QA-сервисы",
+      "summary": "Поставляйте надежное ПО через ручное тестирование, автоматизированное тестирование, регрессионное покрытие, проверки производительности и release-ориентированные QA-процессы.",
+      "intro": "Offshorite помогает командам выпускать ПО с большей уверенностью. Наши QA-сервисы созданы для раннего выявления дефектов, валидации бизнес-процессов, улучшения UX и поддержки стабильных production-релизов.",
+      "services": [
+        "Ручное функциональное тестирование",
+        "Планирование и внедрение автоматизированного тестирования",
+        "Регрессионное тестирование для ongoing releases",
+        "Тестирование производительности, нагрузки и надежности",
+        "Кросс-браузерное и responsive-тестирование",
+        "Валидация CMS-процессов и публикации",
+        "API-тестирование и валидация интеграций",
+        "Отслеживание дефектов, отчетность и проверки готовности к релизу",
+        "Настройка QA-процессов в agile и CI/CD delivery pipelines"
+      ],
+      "why": [
+        "QA рассматривается как часть поставки, а не как финальная мысль",
+        "Подход к тестированию охватывает бизнес-процессы, технические интеграции и UX",
+        "Поддерживает более быстрые релизы через автоматизацию и структурированное планирование тестов"
+      ],
+      "cta": "Повышайте уверенность в релизах с QA-сервисами, построенными вокруг реальных бизнес-процессов.",
+      "sections": []
+    },
+    "/services/api-development-integration": {
+      "title": "Разработка API и системная интеграция",
+      "navLabel": "API и интеграция",
+      "summary": "Создавайте безопасные масштабируемые API и подключайте бизнес-системы, CMS-платформы, облачные сервисы, провайдеров аутентификации, платежные шлюзы и сторонние инструменты.",
+      "intro": "Современные цифровые платформы зависят от надежных интеграций. Offshorite проектирует и разрабатывает API-слои, позволяющие приложениям, CMS-платформам, CRM, облачным сервисам и внешним системам безопасно и эффективно взаимодействовать.",
+      "services": [
+        "Разработка RESTful API на .NET Core и Node.js",
+        "API-интеграция с CMS, CRM, платежами, аутентификацией и облачными сервисами",
+        "Процессы аутентификации на основе OAuth и JWT",
+        "Интеграции входа через Google, LinkedIn, Apple и enterprise",
+        "Интеграция сторонних сервисов и автоматизация процессов",
+        "Документация, тестирование и версионирование API",
+        "Backend-сервисы для web, mobile и SaaS-платформ"
+      ],
+      "why": [
+        "Сильный backend и архитектурный опыт",
+        "Безопасные паттерны интеграции для современных приложений",
+        "Возможность связывать API с CMS, frontend, облаком, AI и бизнес-процессами"
+      ],
+      "cta": "Подключайте системы через безопасные и поддерживаемые API и интеграции.",
+      "sections": []
+    },
+    "/services/ecommerce-solutions": {
+      "title": "E-commerce и онлайн-бизнес решения",
+      "navLabel": "E-commerce",
+      "summary": "Создавайте процессы онлайн-продаж, бронирования, checkout, управления продуктами, платежей и взаимодействия с клиентами для цифрового бизнеса.",
+      "intro": "Offshorite помогает бизнесу создавать e-commerce и онлайн-сервисные платформы, поддерживающие продажи, бронирование, customer journeys, платежи и content-driven commerce. Наш опыт включает кастомные e-commerce платформы, product tools и service workflow systems.",
+      "services": [
+        "Разработка кастомных e-commerce платформ",
+        "Разработка product catalog, checkout, booking и order workflow",
+        "Интеграция платежей и subscription workflows",
+        "Клиентские порталы и CRM-connected commerce experiences",
+        "Генерация print-ready PDF и онлайн design tools",
+        "CMS-powered управление продуктами и контентом",
+        "Улучшения производительности и usability для online sales flows"
+      ],
+      "why": [
+        "Опыт с .NET-based e-commerce платформами и кастомными онлайн-инструментами",
+        "Возможность сочетать CMS, кастомную разработку приложений, API и cloud hosting",
+        "Фокус на бизнес-результатах, usability и масштабируемых transaction workflows"
+      ],
+      "cta": "Создавайте масштабируемые онлайн-опыты покупки, бронирования и взаимодействия с клиентами.",
+      "sections": []
+    },
+    "/services/ai-driven-solutions": {
+      "title": "AI-решения и автоматизация",
+      "navLabel": "AI-решения",
+      "summary": "Используйте AI для ускорения discovery, автоматизации процессов, генерации контента, улучшения поддержки и добавления интеллектуальных product features в существующие платформы.",
+      "intro": "Offshorite применяет AI там, где он улучшает реальные бизнес-процессы: legacy analysis, content operations, support automation, рекомендации, knowledge assistants, reporting summaries и AI-enabled product features, связанные с существующими системами.",
+      "services": [
+        "Интеграция AI chatbots для сайтов и платформ",
+        "GPT-based генерация ответов и помощь в процессах",
+        "AI-генерация контента для цифровых платформ",
+        "Recommendation workflows для learning paths, achievements или user journeys",
+        "AI-assisted CRM и customer engagement features",
+        "Автоматизация повторяющихся бизнес- и support-процессов",
+        "Интеграция AI features в SaaS-платформы и кастомные веб-приложения"
+      ],
+      "why": [
+        "Практический product-опыт интеграции GPT-based APIs",
+        "Возможность сочетать AI features с реальными application workflows",
+        "Фокус на полезной автоматизации, а не на generic AI hype"
+      ],
+      "cta": "Добавляйте AI features, которые улучшают продуктивность, engagement и customer experience.",
+      "sections": []
+    },
+    "/services/database-design-optimization": {
+      "title": "Проектирование и оптимизация баз данных",
+      "navLabel": "Оптимизация БД",
+      "summary": "Проектируйте, оптимизируйте и поддерживайте реляционные и облачные базы данных для веб-приложений, CMS-платформ, SaaS-продуктов и бизнес-систем.",
+      "intro": "Offshorite поддерживает проектирование и оптимизацию БД для приложений, которым нужны надежные структуры данных, масштабируемые запросы, высокая производительность и поддерживаемые схемы. Мы помогаем командам улучшать фундамент БД для текущих нужд и будущего роста.",
+      "services": [
+        "Проектирование и review схем БД",
+        "Оптимизация SQL-запросов и настройка производительности",
+        "Оптимизация Entity Framework и data access layer",
+        "Архитектура API и приложений на основе БД",
+        "Поддержка облачных БД для Azure SQL, Cosmos DB, SQL Server, MySQL, PostgreSQL и MS SQL-based продуктов",
+        "Планирование и валидация миграции данных",
+        "Стратегия индексации и улучшения поддерживаемости"
+      ],
+      "why": [
+        "Сильный backend engineering и архитектурный background",
+        "Опыт с enterprise applications, SaaS systems, CMS platforms и custom portals",
+        "Фокус на производительности, надежности и чистых data access patterns"
+      ],
+      "cta": "Улучшайте скорость и надежность приложений с лучшим проектированием и оптимизацией БД.",
+      "sections": []
+    },
+    "/services/architecture-consulting": {
+      "title": "Архитектурный консалтинг и техническое лидерство",
+      "navLabel": "Архитектурный консалтинг",
+      "summary": "Предоставляйте архитектурные рекомендации, выбор технологий, проектирование решений, технические предложения, анализ feasibility и менторство команд для сложных software initiatives.",
+      "intro": "Offshorite помогает бизнесу принимать лучшие технические решения до и во время разработки. Мы предоставляем architecture consulting, выравнивающий бизнес-цели, бюджет, возможности команды и долгосрочную масштабируемость.",
+      "services": [
+        "Solution architecture и platform design",
+        "Рекомендации technology stack и выбор frameworks",
+        "Feasibility reports, estimates, budget planning и technical proposals",
+        "Architecture reviews и modernization planning",
+        "Clean architecture, SOLID principles и maintainability guidance",
+        "Менторство для engineering teams и technical leads",
+        "Pre-sales support, client-facing solution presentations и discovery workshops"
+      ],
+      "why": [
+        "Опыт как Software Architect и Technical Project Manager",
+        "Связывает бизнес-потребности, technical delivery и team execution",
+        "Сильный background в enterprise digital transformation и offshore delivery"
+      ],
+      "cta": "Начните проект с четкой архитектурой, реалистичными оценками и delivery-ready roadmap.",
+      "sections": []
+    },
+    "/services/mobile-app-development": {
+      "title": "Разработка мобильных приложений",
+      "navLabel": "Мобильные приложения",
+      "summary": "Проектируйте и создавайте iOS, Android и кроссплатформенные мобильные приложения, подключенные к безопасным API, legacy systems, CMS content и cloud services.",
+      "intro": "Offshorite превращает mobile ideas в production-ready apps, определяя user journeys, app architecture, API contracts, authentication, offline behavior, push notifications, analytics, QA coverage и app store readiness.",
+      "services": [
+        "Разработка мобильных приложений iOS и Android",
+        "Кроссплатформенные apps с React Native и Flutter",
+        "Mobile UX flows, wireframes, prototypes и design systems",
+        "Безопасная mobile API integration и authentication",
+        "Push notifications, offline sync, media workflows и location-aware features",
+        "Модернизация mobile apps и улучшение производительности",
+        "Подготовка app store release и post-launch support",
+        "Mobile QA на устройствах, размерах экранов и операционных системах"
+      ],
+      "why": [
+        "Mobile delivery связана с backend, cloud, QA и product strategy",
+        "Cross-platform execution помогает снизить cost при сохранении user experience",
+        "Security, performance, device coverage и maintainability проектируются с самого начала"
+      ],
+      "cta": "Запускайте mobile experience, которое уверенно связывает клиентов, команды и бизнес-системы.",
+      "sections": [
+        {
+          "heading": "Cross-platform delivery",
+          "body": "Создавайте эффективные mobile applications с shared codebases, сохраняя native-quality interaction patterns."
+        },
+        {
+          "heading": "Connected mobile products",
+          "body": "Интегрируйте mobile apps с APIs, CMS platforms, cloud services, payment flows, CRM и analytics."
+        }
+      ]
+    }
+  },
+  "cms": {
+    "/services/cms-development/orchard-cms": {
+      "title": "Orchard CMS / Orchard Core Development",
+      "navLabel": "Orchard CMS",
+      "summary": "Кастомные модули, темы, миграции, multi-tenant CMS architecture и модернизация Orchard Core.",
+      "content": "Offshorite поддерживает внедрения Orchard CMS и Orchard Core для организаций, которым нужны расширяемые .NET-based content platforms. Мы мигрируем legacy Orchard installations, перестраиваем modules, обновляем themes, перепроектируем content parts, улучшаем editor workflows и развертываем Orchard Core на secure cloud infrastructure."
+    },
+    "/services/cms-development/wordpress": {
+      "title": "WordPress Development & Migration",
+      "navLabel": "WordPress",
+      "summary": "Перестройка WordPress, кастомные themes, очистка plugins, CMS migration, performance tuning и улучшения editor experience.",
+      "content": "Мы помогаем командам перейти от fragile WordPress builds к maintainable websites с более чистыми themes, controlled plugins, improved speed, structured content, SEO-safe redirects и лучшими publishing operations."
+    },
+    "/services/cms-development/kentico-kontent": {
+      "title": "Kentico & Kontent.ai Development",
+      "navLabel": "Kentico / Kontent.ai",
+      "summary": "Работа с digital experience platform, structured content, headless CMS migration и omnichannel delivery.",
+      "content": "Offshorite поддерживает миграции Kentico и Kontent.ai для организаций, переходящих к structured content и API-first publishing. Мы сопоставляем content types, перестраиваем components, интегрируем frontend apps и защищаем SEO и governance requirements."
+    },
+    "/services/cms-development/umbraco": {
+      "title": "Umbraco CMS Development",
+      "navLabel": "Umbraco",
+      "summary": "Open-source .NET CMS development, content modeling, integrations, editor workflows и migration support.",
+      "content": "Мы создаем и модернизируем Umbraco platforms с clean document types, reusable components, API integrations, cloud deployment и migration paths от older CMS frameworks."
+    }
+  },
+  "demoProjects": {
+    "/services/custom-web-development": [
+      "Legacy CRM portal перестроен как React dashboard с .NET APIs, role-based access, audit trails и reporting.",
+      "SaaS MVP с subscription workflows, admin console, usage analytics, secure API layer и cloud deployment.",
+      "Document generation platform с templates, approvals, PDF output и integration с existing business data."
+    ],
+    "/services/cms-development": [
+      "Миграция WordPress to Orchard Core с content inventory, URL redirects, reusable widgets и editor workflow rebuild.",
+      "Миграция Kentico to Kontent.ai со structured content models, headless delivery APIs и React frontend integration.",
+      "Umbraco rebuild для legacy marketing site с clean document types, media migration и cloud hosting."
+    ],
+    "/services/mobile-app-development": [
+      "Cross-platform customer app с onboarding, secure login, push notifications, profile management и API integration.",
+      "Field operations mobile app с offline sync, media capture, location-aware workflows и supervisor review screens.",
+      "Companion mobile app для existing portal с shared authentication, alerts и real-time status updates."
+    ],
+    "/services/ai-driven-solutions": [
+      "AI support assistant, обученный на approved knowledge articles, escalation paths и customer-service response patterns.",
+      "Legacy documentation analyzer, который summarizes modules, risks, data entities и modernization opportunities.",
+      "AI content assistant для CMS editors с draft generation, tone controls, compliance checks и publishing workflow support."
+    ]
+  },
+  "demoFallback": [
+    "Пилот модернизации с discovery, проектированием решения, внедрением, валидацией и cloud-ready передачей.",
+    "Проект улучшения процессов, направленный на сокращение ручных шагов и повышение операционной прозрачности.",
+    "Сопровождение и развитие для долгосрочной поддерживаемости, качества и непрерывности бизнеса."
+  ],
+  "capabilityDefaults": {
+    "default": {
+      "define": "Бизнес-процесс, ограничения текущей системы, целевая архитектура, задачи внедрения, проверки качества, операционная передача и измеримые критерии успеха.",
+      "outcome": "Практический результат модернизации, который снижает трение, повышает надежность и готовит платформу к будущим бизнес-потребностям."
+    },
+    "/services/custom-web-development": {
+      "define": "Роли пользователей, экраны, доменные сущности, потоки данных, API endpoints, правила аутентификации, поведение дашборда, потребности в отчетности, интеграции и архитектура развертывания.",
+      "outcome": "Готовое к продакшену веб-приложение или портал с поддерживаемым React UI, безопасными backend-сервисами, чистой обработкой данных, покрытием тестами и roadmap для будущих модулей."
+    },
+    "/services/mobile-app-development": {
+      "define": "Мобильные user journeys, native или cross-platform stack, экраны приложения, API-контракты, offline behavior, push notifications, аутентификация, тестирование на устройствах, analytics и шаги релиза в app stores.",
+      "outcome": "Надежное iOS/Android приложение, которое подключается к бизнес-системам, хорошо работает на реальных устройствах, поддерживает пользовательские процессы и готово к запуску и итерациям."
+    },
+    "/services/cms-development": {
+      "define": "Исходная и целевая CMS, инвентаризация контента, сопоставление типов контента, миграция медиа, URL redirects, перестройка шаблонов, права редакторов, согласования процессов, интеграции и сохранение SEO.",
+      "outcome": "Современная CMS-платформа, где контент безопасно мигрируется, редакторы работают быстрее, URL и поисковая ценность защищены, а будущие цифровые опыты проще создавать."
+    },
+    "/services/ai-driven-solutions": {
+      "define": "AI use case, утвержденные источники знаний, prompts, guardrails, точки человеческой проверки, границы конфиденциальности данных, системные интеграции, метрики успеха и резервные пути.",
+      "outcome": "Полезный AI-процесс, который повышает продуктивность, операции с контентом, качество ответов поддержки или персонализацию продукта без потери бизнес-контроля."
+    },
+    "/services/cloud-services": {
+      "define": "Модель хостинга, облачные сервисы, среды, правила сети/безопасности, хранилище, CDN, мониторинг, резервное копирование, потребности в масштабировании, контроль затрат и последовательность миграции.",
+      "outcome": "Безопасный облачный фундамент, который поддерживает производительность приложений, автоматизацию релизов, observability и предсказуемый рост."
+    },
+    "/services/qa-services": {
+      "define": "Критические user journeys, регрессионные сценарии, покрытие устройств/браузеров, API-проверки, ожидания по производительности, цели автоматизации, процесс дефектов и release gates.",
+      "outcome": "Большая уверенность в релизах с меньшим числом production-дефектов, более четкими критериями приемки и повторяемой валидацией между релизами."
+    },
+    "/services/api-development-integration": {
+      "define": "API resources, контракты запросов и ответов, аутентификация, rate limits, обработка ошибок, сопоставление данных, сторонние системы, версионирование и документация.",
+      "outcome": "Безопасные интеграции, которые позволяют приложениям, CMS-платформам, облачным сервисам и бизнес-инструментам надежно обмениваться данными."
+    }
+  }
+}

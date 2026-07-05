@@ -1,0 +1,371 @@
+{
+  "nav": {
+    "home": "首页",
+    "services": "服务",
+    "about": "关于我们",
+    "blog": "博客",
+    "contact": "联系我们"
+  },
+  "cta": {
+    "primary": "获取免费咨询",
+    "secondary": "探索服务",
+    "discuss": "讨论您的项目",
+    "learn": "了解更多",
+    "schedule": "预约发现通话",
+    "send": "准备邮件"
+  },
+  "common": {
+    "home": "首页",
+    "about": "关于",
+    "services": "服务",
+    "contact": "联系",
+    "cmsDevelopment": "CMS 开发",
+    "notFoundTitle": "页面未找到",
+    "notFoundText": "您请求的页面不可用。请使用导航继续浏览 Offshorite。",
+    "backToTop": "返回顶部",
+    "language": "语言",
+    "coreServices": "核心服务",
+    "cmsPlatforms": "CMS 平台",
+    "basedInRegina": "总部位于 Regina, Canada",
+    "team": "团队",
+    "openMapsLabel": "在 Google Maps 中打开位置",
+    "skipToContent": "跳转到主要内容",
+    "brandName": "Offshorite",
+    "brandEyebrow": "Offshorite",
+    "homeAriaLabel": "Offshorite 首页",
+    "openMenu": "打开导航菜单",
+    "mainNav": "主导航",
+    "breadcrumbNav": "面包屑导航",
+    "companyLocation": "加拿大萨斯喀彻温省里贾纳",
+    "serviceCategoriesAria": "服务类别"
+  },
+  "home": {
+    "eyebrow": "离岸 IT 专家",
+    "title": "遗留平台的数字化转型",
+    "subtitle": "Offshorite 帮助企业现代化现有遗留平台、在 CMS 框架之间迁移、重建老旧应用、采用 AI 驱动的工作流，并将关键业务系统迁移至 cloud-ready 架构。",
+    "servicesTitle": "转型服务",
+    "servicesText": "AI 辅助现代化、CMS 迁移、定制 Web 与移动应用、云、QA、集成及交付领导力。",
+    "whyTitle": "为什么选择 Offshorite",
+    "whyItems": [
+      "专注于遗留平台转型的离岸 IT 专家",
+      "CMS 到 CMS 迁移规划、内容建模及编辑工作流重建",
+      "涵盖 Web、移动、API、云和数据库的应用现代化",
+      "结构化发现资产、路线图、测试用例及工作流自动化",
+      "资深架构与透明执行带来的高性价比交付"
+    ],
+    "proof": [
+      {
+        "value": "12",
+        "label": "服务线"
+      },
+      {
+        "value": "CMS",
+        "label": "多框架迁移"
+      },
+      {
+        "value": "AI",
+        "label": "加速现代化"
+      }
+    ],
+    "testimonialsTitle": "客户成果",
+    "testimonialsText": "涵盖 AI、移动、CMS、云、QA、集成及交付领导力的成功案例。",
+    "bottomCta": "准备好将遗留平台转型为现代数字产品了吗？让我们聊聊。",
+    "visualBandEyebrow": "从遗留到现代",
+    "visualBandTitle": "AI 辅助的 Web、移动、CMS、云与 QA 转型",
+    "visualBandText": "我们利用 AI 加速发现、内容映射、测试规划、文档、支持工作流及现代化路线图，同时确保架构与交付扎根于真实业务系统。",
+    "operatingEyebrow": "运营模式",
+    "operatingLead": "Offshorite 面向已拥有平台、内容、数据、集成和用户的组织。我们帮助将现有系统转化为现代、可维护的数字产品。",
+    "recentProjectsTitle": "近期项目示例",
+    "recentProjectsText": "涵盖 CMS 迁移、应用现代化、移动交付及 AI 自动化的代表性转型工作。",
+    "technologyEyebrow": "技术栈",
+    "technologyTitle": "框架、平台与 CMS 生态",
+    "toolchainEyebrow": "交付工具链",
+    "toolchainTitle": "工程、QA、DevOps 与 AI 工具"
+  },
+  "clients": {
+    "eyebrow": "受到成长型团队信任",
+    "title": "客户经验",
+    "text": "与 Offshorite 交付合作的精选品牌和产品团队。",
+    "carouselLabel": "客户标志轮播"
+  },
+  "cookie": {
+    "ariaLabel": "Cookie 同意通知",
+    "title": "Cookie 偏好",
+    "text": "我们使用必要 Cookie 来支持网站功能，并可能使用分析 Cookie 来改善体验。您可以接受或拒绝可选 Cookie。",
+    "reject": "拒绝",
+    "accept": "接受"
+  },
+  "blog": {
+    "eyebrow": "洞察",
+    "title": "Offshorite 博客",
+    "intro": "关于 CMS、云架构、数字化转型、离岸交付、QA、AI 自动化和现代应用开发的实用指南。",
+    "latestTitle": "最新文章",
+    "latestText": "按类别浏览 Offshorite 洞察。新文章通过博客 JSON 数据文件添加。",
+    "categories": "博客类别",
+    "allCategories": "全部",
+    "readArticle": "阅读文章",
+    "published": "发布",
+    "updated": "更新",
+    "readingTime": "阅读时间",
+    "tags": "标签",
+    "keywords": "SEO 关键词",
+    "backToBlog": "返回博客",
+    "empty": "此类别暂无文章。",
+    "notFoundTitle": "未找到博客文章",
+    "notFoundText": "请求的 Offshorite 博客文章不可用。",
+    "seoTitle": "博客 | Offshorite 数字化转型洞察",
+    "seoDescription": "阅读 Offshorite 关于 CMS 迁移、Orchard Core、Azure、AWS、云架构、DevOps、AI 自动化、离岸开发和数字化转型的洞察。"
+  },
+  "about": {
+    "title": "关于 Offshorite",
+    "punchline": "遗留平台数字化转型的离岸 IT 专家",
+    "body": "Offshorite 是一家总部位于 Regina, Canada 的离岸 IT 咨询公司，专为需要现代化现有软件、迁移 CMS 平台、重建老旧应用并将分散系统整合为可扩展数字产品的企业而设。",
+    "body2": "团队结合 AI 辅助分析、软件架构、CMS 专长、云工程、移动开发、QA 规范及项目领导力，降低转型风险。",
+    "team": "现代化专家，务实执行",
+    "values": [
+      "遗留发现",
+      "CMS 迁移策略",
+      "Cloud-ready 重建",
+      "AI 辅助交付"
+    ],
+    "teamEyebrow": "团队",
+    "focusLead": "我们聚焦现有平台：哪些必须保留、哪些应重建、哪些可自动化、哪些需要更安全的迁移路径。",
+    "focusBody": "包括 CMS 迁移、应用现代化、云架构、API 集成、QA 策略、移动体验及 AI 辅助转型规划。",
+    "purposeEyebrow": "使命",
+    "purposeTitle": "我们为什么做这件事",
+    "purposeBody": "在 Offshorite，我们相信技术应该让业务增长更容易，而不是更复杂。许多公司难以找到可靠的技术人才、管理数字化转型、控制开发成本，并以合适的速度与质量交付项目。我们创建 Offshorite，就是为了通过熟练的离岸 IT 团队、强有力的技术领导力和高性价比交付模式来弥补这一缺口。",
+    "purposeBody2": "我们的目标是帮助企业自信地应对变化，无论是现代化遗留系统、构建可扩展 Web 应用、迁移到云端、改进 CMS 平台，还是加强 QA 和交付流程。",
+    "companyEyebrow": "公司",
+    "companyTitle": "关于 Offshorite",
+    "companyBody": "Offshorite 是一家离岸 IT 咨询公司，建立在超过 15 年的软件开发、解决方案架构、CMS 平台、云服务和技术项目管理实践经验之上。我们的背景包括企业级应用、全球客户、敏捷团队、云基础设施和现代 Web 技术。",
+    "companyBody2": "我们专注于提供实用、可扩展且具成本效益的技术解决方案，覆盖 CMS 开发、定制 Web 应用开发、Azure 和 AWS 云服务、QA 测试及项目管理。凭借 .NET Core、React、Next.js、Node.js、Orchard CMS、WordPress、Kentico、Umbraco、Kontent.ai、Azure 和 AWS 等技术经验，Offshorite 帮助企业将复杂技术挑战转化为可靠的数字解决方案。",
+    "companyBody3": "我们的不同之处在于将深厚技术能力与强项目责任感结合起来。我们不只是写代码，也理解业务目标、管理交付、清晰沟通，并构建支持长期增长的解决方案。",
+    "visionEyebrow": "方向",
+    "visionTitle": "我们的愿景",
+    "visionBody": "我们的愿景是成为值得信赖的离岸技术合作伙伴，帮助企业高效扩展、自信现代化，并在数字优先的世界中竞争。",
+    "visionBody2": "我们希望通过熟练人才、透明沟通和可靠执行，提供高质量 IT 服务并建立长期合作关系。无论支持初创公司、成长型企业还是成熟组织，Offshorite 都专注于打造可扩展、安全并与真实业务成果一致的技术解决方案。",
+    "visionBody3": "我们希望 Offshorite 成为帮助组织降低交付风险、获得认证技术人才、优化成本并成功完成数字化转型的公司。",
+    "contactEyebrow": "开始交流",
+    "contactTitle": "告诉我们您想构建或现代化什么",
+    "contactText": "使用同一联系表单，与 Offshorite 团队分享您的平台、CMS、云、QA 或交付目标。",
+    "imageAlt": "Offshorite 交付团队协作制定技术策略"
+  },
+  "services": {
+    "title": "服务",
+    "tagline": "面向现有平台的数字化转型服务",
+    "all": "全部服务",
+    "capabilities": "能力",
+    "technologies": "技术与工具",
+    "why": "为什么选择 Offshorite",
+    "overview": "探索围绕现代化、迁移、重建、自动化、测试及长期支持构建的服务。",
+    "visualBandEyebrow": "交付生态",
+    "visualBandTitle": "遗留平台转型的互联服务",
+    "visualBandText": "每项服务连接业务流程分析、架构、实施、测试、迁移与支持。"
+  },
+  "contact": {
+    "title": "联系 Offshorite",
+    "intro": "总部位于 Regina, Canada 的 Offshorite 帮助团队转型遗留系统、CMS 平台、应用及工作流。",
+    "name": "姓名",
+    "email": "邮箱",
+    "company": "公司",
+    "service": "感兴趣的服务",
+    "budget": "预算范围",
+    "timeline": "时间线",
+    "message": "留言",
+    "placeholder": "请描述您当前的平台、CMS、痛点、用户、集成及现代化目标。",
+    "direct": "更喜欢直接发邮件？",
+    "note": "此静态表单会准备邮件草稿。生产环境可将相同字段连接至 API 或 serverless 函数。",
+    "visualBandEyebrow": "发现工作坊",
+    "visualBandTitle": "从您当前的平台开始",
+    "visualBandText": "分享遗留应用、CMS 框架、集成、用户、内容模型、痛点及转型目标。我们将制定务实的路线图。",
+    "mailtoSubject": "新的 Offshorite 咨询 - {service}",
+    "mailtoBody": "姓名：{name}\n邮箱：{email}\n公司：{company}\n感兴趣的服务：{service}\n预算范围：{budget}\n时间线：{timeline}\n\n留言：\n{message}\n\n提交时间：{submittedAt}"
+  },
+  "serviceDetail": {
+    "visualBandEyebrow": "服务蓝图",
+    "visualBandTitle": "面向真实现代化工作的 {service}",
+    "visualBandText": "能力围绕应用行为、平台约束、集成、数据、QA、发布策略及可衡量的业务价值来定义。"
+  },
+  "cmsPlatform": {
+    "visualBandEyebrow": "CMS 迁移",
+    "visualBandTitle": "CMS 工作应保护内容、SEO、编辑者及未来交付",
+    "migrationFocus": "迁移重点",
+    "whatGetsCovered": "涵盖内容",
+    "coverageItems": [
+      "内容清单",
+      "URL 重定向",
+      "模板重建",
+      "编辑工作流",
+      "SEO 保留",
+      "云部署"
+    ],
+    "relatedTitle": "相关 CMS 服务",
+    "relatedText": "探索完整的 CMS 现代化与迁移服务。",
+    "viewCmsDev": "查看 CMS 开发",
+    "leadExtra": "我们规划源到目标内容映射、重定向、媒体迁移、模板重建、自定义模块、编辑角色、工作流审批、集成及部署就绪。",
+    "ctaPrefix": "与 Offshorite 规划您的 {platform} 迁移或现代化。"
+  },
+  "graph": {
+    "eyebrow": "转型智能",
+    "title": "现代化进度应当可见。",
+    "text": "Offshorite 跟踪遗留发现、CMS 迁移、应用重建、QA 覆盖及云发布规划的就绪度。",
+    "readinessScore": "就绪评分",
+    "transformationHealth": "转型健康度"
+  },
+  "capability": {
+    "label": "能力",
+    "whatWeDefine": "我们定义的内容",
+    "businessOutcome": "业务成果",
+    "overviewFallback": "此能力作为具体的 {service} 工作流实施，围绕正在现代化的系统定义产品、工程、QA、集成及发布需求。",
+    "listAria": "{service} 能力"
+  },
+  "demoProjects": {
+    "title": "演示项目",
+    "text": "展示此服务如何应用于真实现代化工作的示例项目。"
+  },
+  "footer": {
+    "summary": "Offshorite 是一支离岸 IT 专家团队，帮助企业数字化转型遗留平台、迁移 CMS 框架、现代化应用并交付 cloud-ready 软件。",
+    "quick": "快速链接",
+    "contact": "联系"
+  },
+  "categories": [
+    {
+      "name": "AI 与自动化",
+      "summary": "AI 辅助发现、工作流自动化、遗留分析、支持助手及智能产品功能。"
+    },
+    {
+      "name": "应用现代化",
+      "summary": "将现有 Web、移动、电商、CMS 及内部业务平台转化为可扩展产品。"
+    },
+    {
+      "name": "云、DevOps 与 QA",
+      "summary": "云迁移、自动化发布、测试覆盖、交付治理及运营就绪。"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "发现",
+      "detail": "遗留平台清晰度"
+    },
+    {
+      "label": "迁移",
+      "detail": "CMS 与数据过渡就绪度"
+    },
+    {
+      "label": "构建",
+      "detail": "现代应用交付信心"
+    },
+    {
+      "label": "QA",
+      "detail": "回归与发布覆盖"
+    },
+    {
+      "label": "云",
+      "detail": "部署与扩展就绪度"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Offshorite 为变量过多的 CMS 迁移带来了结构。第一次工作坊后路线图就清晰了。",
+      "name": "数字平台总监",
+      "meta": "CMS 现代化"
+    },
+    {
+      "quote": "他们在建议重建之前理解了旧系统。这使现代化计划可信。",
+      "name": "IT 总监",
+      "meta": "遗留应用重建"
+    },
+    {
+      "quote": "移动计划涵盖产品流程、API、测试及发布就绪。感觉像一条连贯的交付轨道。",
+      "name": "Product Owner",
+      "meta": "移动应用"
+    },
+    {
+      "quote": "AI 概念验证自动化了真实的支持工作流，而非追逐 hype。",
+      "name": "客户体验负责人",
+      "meta": "AI 自动化"
+    },
+    {
+      "quote": "QA 流程在发布前捕获边界情况，给了利益相关者真正的信心。",
+      "name": "Release Manager",
+      "meta": "QA 服务"
+    },
+    {
+      "quote": "他们的 API 集成工作让多个 disconnected 系统感觉像一个平台。",
+      "name": "运营负责人",
+      "meta": "API 集成"
+    },
+    {
+      "quote": "我们的部署流程变得可重复、有文档且压力小得多。",
+      "name": "Engineering Manager",
+      "meta": "DevOps"
+    },
+    {
+      "quote": "他们理解 CMS 编辑者和开发者，使最终平台更易被采用。",
+      "name": "Content Operations Manager",
+      "meta": "数字体验"
+    },
+    {
+      "quote": "云建议务实、成本意识强，并基于我们产品的实际运行方式。",
+      "name": "VP Engineering",
+      "meta": "云架构"
+    },
+    {
+      "quote": "电商工作流工作改善了 checkout 清晰度并减少了手动操作步骤。",
+      "name": "Commercial Systems Lead",
+      "meta": "电商"
+    },
+    {
+      "quote": "Offshorite 帮助将脆弱的内部门户转化为可维护的业务平台。",
+      "name": "Business Systems Lead",
+      "meta": "门户现代化"
+    },
+    {
+      "quote": "他们将技术权衡转化为领导层能够真正做出的决策。",
+      "name": "COO",
+      "meta": "技术领导力"
+    }
+  ],
+  "projects": [
+    {
+      "title": "遗留 CMS 到 Headless 体验平台",
+      "type": "CMS 迁移",
+      "summary": "映射遗留内容、迁移结构化页面、重建编辑工作流、保留重定向并启动 API-first 内容模型。"
+    },
+    {
+      "title": "内部门户现代化",
+      "type": "定制 Web 应用",
+      "summary": "使用 React、安全 API、基于角色的仪表板、报告、文档工作流及自动化发布重建老旧业务门户。"
+    },
+    {
+      "title": "移动现场运营应用",
+      "type": "移动应用",
+      "summary": "设计跨平台移动应用，具备 offline sync、push notifications、安全认证、媒体采集及 backend 集成。"
+    },
+    {
+      "title": "支持团队的 AI 知识助手",
+      "type": "AI 自动化",
+      "summary": "将支持内容、FAQ 及内部流程文档连接为具备受控响应及 escalation 规则的 AI 助手。"
+    }
+  ],
+  "seo": {
+    "homeTitle": "Offshorite | 离岸 IT 专家，助力数字化转型",
+    "homeDescription": "Offshorite 帮助企业改造遗留平台、迁移 CMS 框架、重建 Web 和移动应用，并采用 AI 驱动的云就绪交付。",
+    "homeKeywords": "离岸 IT 专家, 里贾纳软件公司, 数字化转型, 遗留平台现代化, CMS 迁移, 移动应用开发",
+    "aboutTitle": "关于 Offshorite | 加拿大里贾纳离岸 IT 专家",
+    "aboutDescription": "了解位于加拿大里贾纳的 Offshorite 如何帮助企业现代化遗留平台、迁移 CMS、重建应用并交付云就绪系统。",
+    "servicesTitle": "服务 | Offshorite 数字化转型",
+    "servicesDescription": "探索 Offshorite 的 CMS 迁移、应用现代化、AI 自动化、移动开发、云、QA、API 和 DevOps 服务。",
+    "contactTitle": "联系 Offshorite | 加拿大里贾纳",
+    "contactDescription": "联系位于加拿大里贾纳的 Offshorite，讨论遗留平台现代化、CMS 迁移、应用开发、AI、云、QA 或移动开发。",
+    "notFoundTitle": "页面未找到 | Offshorite",
+    "notFoundDescription": "找不到请求的 Offshorite 页面。",
+    "serviceTitle": "{service} | Offshorite",
+    "serviceDescriptionSuffix": "Offshorite 提供离岸 IT 专业知识，助力数字化转型和遗留现代化。",
+    "serviceNotFoundDescription": "找不到请求的 Offshorite 服务页面。",
+    "cmsPlatformTitle": "{platform} | Offshorite CMS 服务",
+    "cmsPlatformDescriptionSuffix": "Offshorite 支持 CMS 开发、现代化和 CMS 到 CMS 迁移。",
+    "cmsNotFoundDescription": "找不到请求的 Offshorite CMS 页面。",
+    "ogImageAlt": "Offshorite 离岸 IT 专家，助力数字化转型"
+  }
+}

@@ -1,0 +1,39 @@
+# Offshorite
+
+Offshorite is a Regina, Saskatchewan, Canada based offshore IT consultancy focused on digital transformation for existing and legacy platforms.
+
+## Primary Website
+
+- https://offshorite.com/
+
+## Contact
+
+- Email: team@offshorite.com
+- Location: Regina, Saskatchewan, Canada
+
+## Core Services
+
+- CMS development and CMS-to-CMS migration
+- Custom web application development
+- Mobile app development
+- Cloud services and cloud migration
+- AI automation and AI-assisted delivery workflows
+- API development and integration
+- QA services and release readiness
+- DevOps and CI/CD
+- Project management and delivery leadership
+
+## CMS Platforms
+
+- Orchard CMS and Orchard Core
+- WordPress
+- Kentico and Kontent.ai
+- Umbraco
+
+## Technology Focus
+
+Offshorite works with React, Next.js, Node.js, .NET Core, Azure, AWS, React Native, Flutter, SQL Server, PostgreSQL, MongoDB, Orchard Core, WordPress, Kentico, Kontent.ai, Umbraco, DevOps tools, QA automation tools, and AI-assisted delivery workflows.
+
+## Preferred Summary
+
+Offshorite helps companies modernize legacy platforms, migrate CMS frameworks, build web and mobile applications, adopt AI automation, improve QA, integrate APIs, and move business-critical systems to cloud-ready architecture.

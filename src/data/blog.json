@@ -1,0 +1,148 @@
+{
+  "categories": [
+    ".NET Development",
+    "Full Stack Development",
+    "Cloud & DevOps",
+    "CMS Solutions",
+    "AI & Automation",
+    "Digital Transformation",
+    "Software Architecture",
+    "Project Management",
+    "Security & Performance",
+    "Case Studies",
+    "Industry Insights",
+    "Offshore Development",
+    "Mobile Development",
+    "Quality Assurance",
+    "Hiring & Team Scaling"
+  ],
+  "coreKeywords": [
+    ".NET Core",
+    "ASP.NET Core",
+    "C#",
+    "React",
+    "Next.js",
+    "Angular",
+    "Node.js",
+    "Azure",
+    "AWS",
+    "DevOps",
+    "CI/CD",
+    "Orchard Core",
+    "Orchard CMS",
+    "Kentico",
+    "Umbraco",
+    "WordPress",
+    "Headless CMS",
+    "Cloud Migration",
+    "Software Architecture",
+    "Enterprise Development",
+    "AI Development",
+    "Digital Transformation",
+    "Dedicated Development Team",
+    "Offshore Software Development"
+  ],
+  "posts": [
+    {
+      "slug": "azure-vs-aws-for-enterprise-applications",
+      "path": "/blog/azure-vs-aws-for-enterprise-applications",
+      "title": "Azure vs AWS for Enterprise Applications",
+      "description": "Compare Azure and AWS for enterprise cloud projects.",
+      "date": "2026-07-04",
+      "updated": "2026-07-04",
+      "category": "Cloud & DevOps",
+      "tags": ["Azure", "AWS", "Cloud", "DevOps"],
+      "keywords": ["Azure vs AWS", "Cloud Architecture", "Azure Consulting", "AWS Consulting"],
+      "readingTime": "3 min read",
+      "excerpt": "Azure and AWS are both strong enterprise cloud platforms. The right choice depends on technology stack, governance, integrations, cost model, and long-term delivery needs.",
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Azure and AWS are the two leading enterprise cloud platforms. Both can support scalable, secure, and modern business applications, but each platform has different strengths depending on your existing systems, internal skills, compliance needs, and roadmap."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "content": "Azure"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Best for Microsoft ecosystem",
+            "Excellent .NET integration",
+            "Hybrid cloud",
+            "Azure DevOps"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "content": "AWS"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Largest cloud ecosystem",
+            "Mature serverless services",
+            "Global infrastructure",
+            "Extensive managed services"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "content": "How Offshorite Helps"
+        },
+        {
+          "type": "paragraph",
+          "content": "We design secure, scalable cloud architectures, automate CI/CD pipelines, optimize cloud costs, and modernize enterprise applications on Azure and AWS."
+        }
+      ]
+    },
+    {
+      "slug": "why-orchard-core-cms-is-the-best-choice-for-enterprise-websites-in-2026",
+      "path": "/blog/why-orchard-core-cms-is-the-best-choice-for-enterprise-websites-in-2026",
+      "title": "Why Orchard Core CMS Is the Best Choice for Enterprise Websites in 2026",
+      "description": "Learn why Orchard Core is a leading enterprise CMS.",
+      "date": "2026-07-04",
+      "updated": "2026-07-04",
+      "category": "CMS Solutions",
+      "tags": ["Orchard Core", "Orchard CMS", "ASP.NET Core", "Headless CMS"],
+      "keywords": ["Orchard Core CMS", "Enterprise CMS", "ASP.NET Core CMS", "Headless CMS"],
+      "readingTime": "3 min read",
+      "excerpt": "Orchard Core gives enterprise teams a modular, secure, scalable, and headless-ready CMS foundation built on ASP.NET Core.",
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Orchard Core is a modern modular CMS built on ASP.NET Core. It supports multi-tenancy, headless delivery, localization, workflows, strong security, and excellent scalability."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "content": "Benefits"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Modular architecture",
+            "Enterprise scalability",
+            "Multi-tenant support",
+            "Headless APIs",
+            "Azure & AWS deployment",
+            "Strong security",
+            "High performance"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "content": "Why Offshorite"
+        },
+        {
+          "type": "paragraph",
+          "content": "Offshorite delivers enterprise CMS implementations, migrations, cloud hosting, performance optimization, DevOps, and ongoing support for Orchard Core solutions."
+        }
+      ]
+    }
+  ]
+}

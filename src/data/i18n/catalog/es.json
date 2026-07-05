@@ -1,0 +1,450 @@
+{
+  "cmsLinks": {
+    "title": "Páginas de frameworks CMS",
+    "text": "Cada framework CMS tiene su propia página para planificación de modernización, desarrollo y migración."
+  },
+  "services": {
+    "/services/cms-development": {
+      "title": "Desarrollo CMS y plataformas de experiencia digital",
+      "navLabel": "Desarrollo CMS",
+      "summary": "Modernice plataformas CMS, migre entre frameworks CMS, reconstruya modelos de contenido, mejore flujos de trabajo editoriales y respalde la entrega con Orchard, WordPress, Kentico, Kontent.ai y Umbraco.",
+      "intro": "Offshorite ayuda a las organizaciones a transformar plataformas CMS heredadas en sistemas de experiencia digital mantenibles. Planificamos migraciones CMS a CMS, mapeamos tipos de contenido, reconstruimos plantillas, migramos bibliotecas de medios, preservamos URLs SEO, rediseñamos flujos de publicación y conectamos la entrega de contenido con frontend moderno, APIs, nube y necesidades de gobernanza.",
+      "services": [
+        "Estrategia y ejecución de migración CMS a CMS",
+        "Modernización de Orchard CMS y Orchard Core",
+        "Reconstrucciones de WordPress, limpieza de plugins y optimización de rendimiento",
+        "Migración de Kentico a Kontent.ai o CMS headless",
+        "Modelo de contenido Umbraco, plantillas y desarrollo de integraciones",
+        "Inventario de contenido, mapeo de URLs, redirecciones y preservación SEO",
+        "Arquitectura CMS headless con entrega de contenido API-first",
+        "Flujos editoriales, aprobaciones, gobernanza y controles de cumplimiento",
+        "Despliegue CMS en la nube en Azure o AWS"
+      ],
+      "why": [
+        "Amplia experiencia en múltiples frameworks CMS, no solo en una plataforma",
+        "Capacidad de combinar trabajo CMS con desarrollo personalizado .NET, API, nube y frontend",
+        "Enfoque en experiencia editorial, velocidad de publicación, gobernanza, escalabilidad y mantenibilidad a largo plazo",
+        "Entrega offshore rentable sin comprometer la calidad técnica"
+      ],
+      "cta": "Modernice su experiencia CMS con una plataforma escalable en la que editores y clientes puedan confiar.",
+      "sections": [
+        {
+          "heading": "Orchard CMS / Orchard Core Development",
+          "body": "Módulos personalizados, temas, migraciones e implementaciones CMS empresariales para empresas que necesitan plataformas de contenido extensibles basadas en .NET."
+        },
+        {
+          "heading": "WordPress Development",
+          "body": "Temas personalizados, personalización de plugins, optimización de rendimiento, soporte de page builders y sitios web empresariales centrados en contenido."
+        },
+        {
+          "heading": "Kentico & Kontent.ai",
+          "body": "Implementaciones de experiencia digital y CMS headless para contenido estructurado, publicación omnicanal y entrega basada en API."
+        },
+        {
+          "heading": "Umbraco CMS",
+          "body": "Desarrollo CMS .NET de código abierto para sitios web flexibles, integraciones y flujos de contenido amigables para editores."
+        }
+      ]
+    },
+    "/services/custom-web-development": {
+      "title": "Desarrollo de aplicaciones web personalizadas",
+      "navLabel": "Apps web personalizadas",
+      "summary": "Modernice aplicaciones web heredadas en portales escalables, productos SaaS, paneles, plataformas respaldadas por API y sistemas empresariales.",
+      "intro": "Offshorite reconstruye aplicaciones envejecidas en plataformas digitales mantenibles. Definimos modelos de dominio, roles de usuario, interfaces React, contratos de API, flujos de datos, autenticación, informes, portales de administración, integraciones, cobertura de pruebas y arquitectura de despliegue.",
+      "services": [
+        "Desarrollo de aplicaciones web empresariales",
+        "Diseño e implementación de plataformas SaaS",
+        "Portales y paneles empresariales personalizados",
+        "Desarrollo de API RESTful y servicios backend",
+        "Arquitectura de aplicaciones microservicios y modular",
+        "Desarrollo frontend con React, Next.js, Gatsby, Knockout y JavaScript moderno",
+        "Desarrollo backend con .NET Core, ASP.NET MVC, Node.js y Express.js",
+        "Modernización de aplicaciones heredadas y mejora de funcionalidades",
+        "Flujos de generación de documentos web a PDF",
+        "Herramientas de diseño interactivas y experiencias web basadas en canvas"
+      ],
+      "why": [
+        "Sólida experiencia práctica en ingeniería con experiencia en arquitectura senior",
+        "Capacidad de gestionar la entrega tanto de frontend como de backend",
+        "Enfoque en código limpio, principios SOLID, rendimiento, usabilidad y mantenibilidad",
+        "Experiencia construyendo productos escalables, portales, herramientas de e-commerce y plataformas empresariales"
+      ],
+      "cta": "Convierta su idea de negocio en una aplicación web segura, escalable y lista para producción.",
+      "sections": [
+        {
+          "heading": ".NET Core Application Development",
+          "body": "Aplicaciones web escalables, APIs, sistemas empresariales y servicios backend listos para la nube usando .NET Core y C#."
+        },
+        {
+          "heading": "Full-Stack Development",
+          "body": "Entrega integral en UI, APIs, lógica de negocio, bases de datos, integraciones y pipelines de despliegue."
+        },
+        {
+          "heading": "React & Next.js Development",
+          "body": "Experiencias frontend modernas diseñadas para rendimiento, SEO, capacidad de respuesta y arquitectura de componentes mantenible."
+        },
+        {
+          "heading": "Node.js API Development",
+          "body": "Servicios backend, integraciones, capas de API y funciones en tiempo real usando Node.js y Express.js."
+        }
+      ]
+    },
+    "/services/cloud-services": {
+      "title": "Servicios en la nube, migración y arquitectura",
+      "navLabel": "Servicios en la nube",
+      "summary": "Planifique, despliegue, optimice y asegure infraestructura en la nube en Azure y AWS para aplicaciones web, plataformas CMS, APIs, almacenamiento, entrega de medios y cargas de trabajo empresariales.",
+      "intro": "Offshorite ayuda a las empresas a pasar de infraestructuras frágiles a entornos en la nube escalables y optimizados en costos. Diseñamos arquitecturas en la nube que respaldan rendimiento, seguridad, automatización y crecimiento en Azure y AWS.",
+      "services": [
+        "Planificación de arquitectura en la nube Azure y AWS",
+        "Alojamiento y despliegue de aplicaciones en plataformas en la nube",
+        "Migración y modernización en la nube de aplicaciones existentes",
+        "Configuración de Azure Web Apps, Virtual Machines, Blob Storage, CDN, Redis Cache y Cosmos DB",
+        "Soporte de AWS Amplify, CloudFront, S3, Elastic Beanstalk, Lambda, API Gateway, ECS y EKS",
+        "Redes seguras con private endpoints, NAT gateways, reverse proxy y controles de seguridad de infraestructura",
+        "Optimización de almacenamiento en la nube y entrega de medios",
+        "Optimización de costos en la nube y ajuste de rendimiento",
+        "Monitoreo, registro y preparación operativa"
+      ],
+      "why": [
+        "Experiencia práctica en entrega en la nube tanto en Azure como en AWS",
+        "Sólida comprensión de arquitectura de aplicaciones, no solo configuración de infraestructura",
+        "Capacidad de desplegar CMS, SaaS, medios, API y sistemas empresariales en entornos cloud-first",
+        "Seguridad, eficiencia de costos, escalabilidad y automatización de entrega integradas en el enfoque"
+      ],
+      "cta": "Construya una base en la nube segura, escalable, automatizada y lista para crecer.",
+      "sections": [
+        {
+          "heading": "Azure Cloud Services",
+          "body": "Alojamiento de aplicaciones web, máquinas virtuales, almacenamiento, CDN, SSO, Redis, Cosmos DB, private endpoints, NAT gateways y despliegues seguros en la nube."
+        },
+        {
+          "heading": "AWS Cloud Services",
+          "body": "CloudFront, S3, Elastic Beanstalk, Lambda, Lambda@Edge, API Gateway, ECS, EKS, CloudWatch y entrega de aplicaciones basada en AWS."
+        },
+        {
+          "heading": "Cloud Migration",
+          "body": "Evaluación, planificación, migración, validación, optimización de rendimiento y soporte post-migración."
+        },
+        {
+          "heading": "Cloud Optimization",
+          "body": "Reduzca desperdicios, mejore el rendimiento, fortalezca la seguridad y alinee el gasto en la nube con el valor empresarial."
+        }
+      ]
+    },
+    "/services/devops-ci-cd": {
+      "title": "DevOps y automatización de pipelines CI/CD",
+      "navLabel": "DevOps & CI/CD",
+      "summary": "Automatice flujos de compilación, lanzamiento, pruebas y despliegue para ayudar a los equipos a entregar más rápido con menos errores manuales.",
+      "intro": "Offshorite respalda la entrega moderna de software mediante prácticas DevOps que unen desarrollo, QA, infraestructura y gestión de lanzamientos. Ayudamos a los equipos a crear pipelines de entrega repetibles, trazables y confiables.",
+      "services": [
+        "Configuración y mantenimiento de pipelines Azure DevOps",
+        "Automatización CI/CD para aplicaciones frontend y backend",
+        "Flujos de compilación y lanzamiento para .NET, Node.js, React y plataformas CMS",
+        "Gestión de entornos de desarrollo, staging, QA y producción",
+        "Automatización de despliegue en Azure y AWS",
+        "Flujos de control de versiones y gobernanza de lanzamientos",
+        "Integración de verificaciones QA en pipelines de lanzamiento",
+        "Planificación de rollback y mejoras en la confiabilidad del despliegue"
+      ],
+      "why": [
+        "Experiencia conectando desarrollo, QA, nube y gestión de proyectos en un solo proceso de entrega",
+        "Reduce el riesgo de despliegue manual y mejora la consistencia de lanzamientos",
+        "Respaldar iteración más rápida preservando estabilidad y responsabilidad"
+      ],
+      "cta": "Pase de lanzamientos manuales a pipelines de entrega automatizados y confiables.",
+      "sections": []
+    },
+    "/services/project-management": {
+      "title": "Gestión de proyectos y liderazgo en entrega",
+      "navLabel": "Gestión de proyectos",
+      "summary": "Lidere proyectos tecnológicos desde la idea hasta el lanzamiento con planificación ágil, comunicación con stakeholders, gestión de riesgos, documentación y gobernanza disciplinada de entrega.",
+      "intro": "Offshorite combina experiencia técnica con gestión de proyectos profesional. Ayudamos a las empresas a convertir requisitos en planes accionables, gestionar equipos distribuidos, rastrear riesgos, alinear stakeholders y entregar resultados medibles.",
+      "services": [
+        "Gestión de proyectos ágil con Scrum, Kanban y métodos híbridos",
+        "Hoja de ruta de producto, backlog, planificación de sprints, revisiones y retrospectivas",
+        "Recopilación de requisitos empresariales y técnicos",
+        "Comunicación con stakeholders, informes ejecutivos y actualizaciones de entrega",
+        "Identificación de riesgos, planificación de mitigación y resolución de problemas",
+        "Planificación de recursos, cronogramas, hitos y seguimiento de entrega",
+        "Documentación técnica, creación de WBS y registros aptos para auditoría",
+        "Coordinación multifuncional entre equipos de desarrollo, QA, infraestructura y negocio",
+        "Gestión de flujos específicos de CMS para editores de contenido, equipos de publicación, aprobaciones y cumplimiento",
+        "Conciencia presupuestaria, control de alcance y gestión de entrega offshore"
+      ],
+      "why": [
+        "Fuerte combinación de experiencia en arquitectura de software y gestión de proyectos",
+        "Capacidad de comunicarse con ejecutivos, equipos de producto, desarrolladores, QA y equipos de infraestructura",
+        "Experiencia liderando equipos offshore y gestionando entrega integral de productos digitales",
+        "Formación PMP y experiencia práctica en entrega ágil ayudan a reducir incertidumbre y mejorar la ejecución"
+      ],
+      "cta": "Entregue proyectos con claridad, responsabilidad, transparencia y confianza técnica.",
+      "sections": [
+        {
+          "heading": "CMS Project Management",
+          "body": "Gestione editores de contenido, flujos de publicación, aprobaciones de cumplimiento, planificación de migración y gobernanza para plataformas basadas en CMS."
+        },
+        {
+          "heading": "Technical Delivery Leadership",
+          "body": "Traduzca objetivos empresariales en arquitectura, hitos, planes de sprint y resultados listos para producción."
+        },
+        {
+          "heading": "Stakeholder Alignment",
+          "body": "Mantenga alineados a propietarios de negocio, ejecutivos, equipos de entrega y colaboradores técnicos durante todo el ciclo del proyecto."
+        }
+      ]
+    },
+    "/services/qa-services": {
+      "title": "Servicios de aseguramiento de calidad y pruebas",
+      "navLabel": "Servicios QA",
+      "summary": "Entregue software confiable mediante pruebas manuales, pruebas automatizadas, cobertura de regresión, verificaciones de rendimiento y procesos QA orientados al lanzamiento.",
+      "intro": "Offshorite ayuda a los equipos a lanzar software con mayor confianza. Nuestros servicios QA están diseñados para identificar defectos temprano, validar flujos empresariales, mejorar la experiencia de usuario y respaldar lanzamientos estables en producción.",
+      "services": [
+        "Pruebas funcionales manuales",
+        "Planificación e implementación de pruebas automatizadas",
+        "Pruebas de regresión para lanzamientos continuos",
+        "Pruebas de rendimiento, carga y confiabilidad",
+        "Pruebas multiplataforma y responsivas",
+        "Validación de flujos CMS y publicación",
+        "Pruebas de API y validación de integraciones",
+        "Seguimiento de defectos, informes y verificaciones de preparación para lanzamiento",
+        "Configuración de procesos QA dentro de pipelines ágiles y CI/CD"
+      ],
+      "why": [
+        "QA se trata como parte de la entrega, no como un pensamiento final",
+        "El enfoque de pruebas cubre flujos empresariales, integraciones técnicas y experiencia de usuario",
+        "Respaldar lanzamientos más rápidos mediante automatización y planificación estructurada de pruebas"
+      ],
+      "cta": "Mejore la confianza en los lanzamientos con servicios QA construidos alrededor de flujos empresariales reales.",
+      "sections": []
+    },
+    "/services/api-development-integration": {
+      "title": "Desarrollo de API e integración de sistemas",
+      "navLabel": "API e integración",
+      "summary": "Construya APIs seguras y escalables y conecte sistemas empresariales, plataformas CMS, servicios en la nube, proveedores de autenticación, pasarelas de pago y herramientas de terceros.",
+      "intro": "Las plataformas digitales modernas dependen de integraciones confiables. Offshorite diseña y desarrolla capas de API que permiten que aplicaciones, plataformas CMS, CRMs, servicios en la nube y sistemas externos se comuniquen de forma segura y eficiente.",
+      "services": [
+        "Desarrollo de API RESTful con .NET Core y Node.js",
+        "Integración de API con CMS, CRM, pagos, autenticación y servicios en la nube",
+        "Flujos de autenticación basados en OAuth y JWT",
+        "Integraciones de inicio de sesión con Google, LinkedIn, Apple y empresariales",
+        "Integración de servicios de terceros y automatización de flujos",
+        "Documentación, pruebas y versionado de API",
+        "Servicios backend para plataformas web, móviles y SaaS"
+      ],
+      "why": [
+        "Sólida experiencia en backend y arquitectura",
+        "Patrones de integración seguros para aplicaciones modernas",
+        "Capacidad de conectar APIs con CMS, frontend, nube, AI y flujos empresariales"
+      ],
+      "cta": "Conecte sus sistemas con APIs e integraciones seguras y mantenibles.",
+      "sections": []
+    },
+    "/services/ecommerce-solutions": {
+      "title": "Soluciones de e-commerce y negocios en línea",
+      "navLabel": "E-commerce",
+      "summary": "Cree flujos de venta en línea, reservas, checkout, gestión de productos, pagos y engagement de clientes para negocios digitales.",
+      "intro": "Offshorite ayuda a las empresas a construir plataformas de e-commerce y servicios en línea que respaldan ventas, reservas, recorridos de clientes, pagos y comercio impulsado por contenido. Nuestra experiencia incluye plataformas de e-commerce personalizadas, herramientas de producto y sistemas de flujos de servicio.",
+      "services": [
+        "Desarrollo de plataformas de e-commerce personalizadas",
+        "Desarrollo de catálogo de productos, checkout, reservas y flujos de pedidos",
+        "Integración de pagos y flujos de suscripción",
+        "Portales de clientes y experiencias de comercio conectadas a CRM",
+        "Generación de PDF listos para impresión y herramientas de diseño en línea",
+        "Gestión de productos y contenido impulsada por CMS",
+        "Mejoras de rendimiento y usabilidad para flujos de ventas en línea"
+      ],
+      "why": [
+        "Experiencia con plataformas de e-commerce basadas en .NET y herramientas en línea personalizadas",
+        "Capacidad de combinar CMS, desarrollo de apps personalizadas, APIs y alojamiento en la nube",
+        "Enfoque en resultados empresariales, usabilidad y flujos de transacción escalables"
+      ],
+      "cta": "Construya experiencias de compra, reserva y engagement de clientes en línea que escalen.",
+      "sections": []
+    },
+    "/services/ai-driven-solutions": {
+      "title": "Soluciones impulsadas por AI y automatización",
+      "navLabel": "Soluciones AI",
+      "summary": "Use AI para acelerar el descubrimiento, automatizar flujos, generar contenido, mejorar el soporte y agregar funciones inteligentes de producto a plataformas existentes.",
+      "intro": "Offshorite aplica AI donde mejora flujos empresariales reales: análisis de sistemas heredados, operaciones de contenido, automatización de soporte, recomendaciones, asistentes de conocimiento, resúmenes de informes y funciones de producto habilitadas por AI conectadas a sistemas existentes.",
+      "services": [
+        "Integración de chatbots AI para sitios web y plataformas",
+        "Generación de respuestas basada en GPT y asistencia en flujos",
+        "Generación de contenido AI para plataformas digitales",
+        "Flujos de recomendación para rutas de aprendizaje, logros o recorridos de usuario",
+        "Funciones de CRM y engagement de clientes asistidas por AI",
+        "Automatización de procesos empresariales y de soporte repetitivos",
+        "Integración de funciones AI en plataformas SaaS y aplicaciones web personalizadas"
+      ],
+      "why": [
+        "Experiencia práctica de producto integrando APIs basadas en GPT",
+        "Capacidad de combinar funciones AI con flujos de aplicación reales",
+        "Enfoque en automatización útil, no en hype genérico de AI"
+      ],
+      "cta": "Agregue funciones AI que mejoren la productividad, el engagement y la experiencia del cliente.",
+      "sections": []
+    },
+    "/services/database-design-optimization": {
+      "title": "Diseño y optimización de bases de datos",
+      "navLabel": "Optimización de bases de datos",
+      "summary": "Diseñe, optimice y respalde bases de datos relacionales y en la nube para aplicaciones web, plataformas CMS, productos SaaS y sistemas empresariales.",
+      "intro": "Offshorite respalda el diseño y optimización de bases de datos para aplicaciones que necesitan estructuras de datos confiables, consultas escalables, rendimiento sólido y esquemas mantenibles. Ayudamos a los equipos a mejorar las bases de datos para necesidades actuales y crecimiento futuro.",
+      "services": [
+        "Diseño y revisión de esquemas de base de datos",
+        "Optimización de consultas SQL y ajuste de rendimiento",
+        "Optimización de Entity Framework y capa de acceso a datos",
+        "Arquitectura de API y aplicaciones respaldadas por base de datos",
+        "Soporte de bases de datos en la nube para Azure SQL, Cosmos DB, SQL Server, MySQL, PostgreSQL y productos basados en MS SQL",
+        "Planificación y validación de migración de datos",
+        "Estrategia de indexación y mejoras de mantenibilidad"
+      ],
+      "why": [
+        "Sólido historial en ingeniería backend y arquitectura",
+        "Experiencia con aplicaciones empresariales, sistemas SaaS, plataformas CMS y portales personalizados",
+        "Enfoque en rendimiento, confiabilidad y patrones limpios de acceso a datos"
+      ],
+      "cta": "Mejore la velocidad y confiabilidad de la aplicación con mejor diseño y optimización de base de datos.",
+      "sections": []
+    },
+    "/services/architecture-consulting": {
+      "title": "Consultoría de arquitectura y liderazgo técnico",
+      "navLabel": "Consultoría de arquitectura",
+      "summary": "Proporcione orientación de arquitectura, selección de tecnología, diseño de soluciones, propuestas técnicas, análisis de viabilidad y mentoría de equipos para iniciativas de software complejas.",
+      "intro": "Offshorite ayuda a las empresas a tomar mejores decisiones técnicas antes y durante el desarrollo. Ofrecemos consultoría de arquitectura que alinea objetivos empresariales, presupuesto, capacidades del equipo y escalabilidad a largo plazo.",
+      "services": [
+        "Arquitectura de soluciones y diseño de plataformas",
+        "Recomendación de stack tecnológico y selección de frameworks",
+        "Informes de viabilidad, estimaciones, planificación presupuestaria y propuestas técnicas",
+        "Revisiones de arquitectura y planificación de modernización",
+        "Arquitectura limpia, principios SOLID y orientación de mantenibilidad",
+        "Mentoría para equipos de ingeniería y líderes técnicos",
+        "Soporte pre-venta, presentaciones de soluciones al cliente y talleres de descubrimiento"
+      ],
+      "why": [
+        "Experiencia como Software Architect y Technical Project Manager",
+        "Puede conectar necesidades empresariales, entrega técnica y ejecución del equipo",
+        "Sólido historial en transformación digital empresarial y entrega offshore"
+      ],
+      "cta": "Inicie su proyecto con arquitectura clara, estimaciones realistas y una hoja de ruta lista para entrega.",
+      "sections": []
+    },
+    "/services/mobile-app-development": {
+      "title": "Desarrollo de aplicaciones móviles",
+      "navLabel": "Apps móviles",
+      "summary": "Diseñe y construya apps móviles para iOS, Android y multiplataforma conectadas a APIs seguras, sistemas heredados, contenido CMS y servicios en la nube.",
+      "intro": "Offshorite convierte ideas móviles en apps listas para producción definiendo recorridos de usuario, arquitectura de app, contratos de API, autenticación, comportamiento offline, notificaciones push, analítica, cobertura QA y preparación para app stores.",
+      "services": [
+        "Desarrollo de aplicaciones móviles iOS y Android",
+        "Apps multiplataforma con React Native y Flutter",
+        "Flujos UX móviles, wireframes, prototipos y sistemas de diseño",
+        "Integración segura de API móvil y autenticación",
+        "Notificaciones push, sincronización offline, flujos de medios y funciones basadas en ubicación",
+        "Modernización de apps móviles y mejora de rendimiento",
+        "Preparación de lanzamiento en app stores y soporte post-lanzamiento",
+        "QA móvil en dispositivos, tamaños de pantalla y sistemas operativos"
+      ],
+      "why": [
+        "La entrega móvil está conectada con backend, nube, QA y estrategia de producto",
+        "La ejecución multiplataforma ayuda a reducir costos preservando la experiencia de usuario",
+        "Seguridad, rendimiento, cobertura de dispositivos y mantenibilidad se diseñan desde el inicio"
+      ],
+      "cta": "Lance una experiencia móvil que conecte clientes, equipos y sistemas empresariales con confianza.",
+      "sections": [
+        {
+          "heading": "Cross-platform delivery",
+          "body": "Construya aplicaciones móviles eficientes con bases de código compartidas manteniendo patrones de interacción de calidad nativa."
+        },
+        {
+          "heading": "Connected mobile products",
+          "body": "Integre apps móviles con APIs, plataformas CMS, servicios en la nube, flujos de pago, CRM y analítica."
+        }
+      ]
+    }
+  },
+  "cms": {
+    "/services/cms-development/orchard-cms": {
+      "title": "Orchard CMS / Orchard Core Development",
+      "navLabel": "Orchard CMS",
+      "summary": "Módulos personalizados, temas, migraciones, arquitectura CMS multi-tenant y modernización de Orchard Core.",
+      "content": "Offshorite respalda implementaciones de Orchard CMS y Orchard Core para organizaciones que necesitan plataformas de contenido extensibles basadas en .NET. Migramos instalaciones Orchard heredadas, reconstruimos módulos, actualizamos temas, rediseñamos content parts, mejoramos flujos editoriales y desplegamos Orchard Core en infraestructura en la nube segura."
+    },
+    "/services/cms-development/wordpress": {
+      "title": "WordPress Development & Migration",
+      "navLabel": "WordPress",
+      "summary": "Reconstrucciones de WordPress, temas personalizados, limpieza de plugins, migración CMS, optimización de rendimiento y mejoras de experiencia editorial.",
+      "content": "Ayudamos a los equipos a pasar de builds frágiles de WordPress a sitios web mantenibles con temas más limpios, plugins controlados, mayor velocidad, contenido estructurado, redirecciones seguras para SEO y mejores operaciones de publicación."
+    },
+    "/services/cms-development/kentico-kontent": {
+      "title": "Kentico & Kontent.ai Development",
+      "navLabel": "Kentico / Kontent.ai",
+      "summary": "Trabajo en plataforma de experiencia digital, contenido estructurado, migración CMS headless y entrega omnicanal.",
+      "content": "Offshorite respalda migraciones de Kentico y Kontent.ai para organizaciones que avanzan hacia contenido estructurado y publicación API-first. Mapeamos tipos de contenido, reconstruimos componentes, integramos apps frontend y protegemos requisitos SEO y de gobernanza."
+    },
+    "/services/cms-development/umbraco": {
+      "title": "Umbraco CMS Development",
+      "navLabel": "Umbraco",
+      "summary": "Desarrollo CMS .NET de código abierto, modelado de contenido, integraciones, flujos editoriales y soporte de migración.",
+      "content": "Construimos y modernizamos plataformas Umbraco con document types limpios, componentes reutilizables, integraciones API, despliegue en la nube y rutas de migración desde frameworks CMS más antiguos."
+    }
+  },
+  "demoProjects": {
+    "/services/custom-web-development": [
+      "Portal CRM heredado reconstruido como panel React con APIs .NET, acceso basado en roles, auditoría e informes.",
+      "MVP SaaS con flujos de suscripción, consola de administración, analítica de uso, capa API segura y despliegue en la nube.",
+      "Plataforma de generación de documentos con plantillas, aprobaciones, salida PDF e integración con datos empresariales existentes."
+    ],
+    "/services/cms-development": [
+      "Migración de WordPress a Orchard Core con inventario de contenido, redirecciones URL, widgets reutilizables y reconstrucción de flujo editorial.",
+      "Migración de Kentico a Kontent.ai con modelos de contenido estructurado, APIs de entrega headless e integración frontend React.",
+      "Reconstrucción Umbraco para sitio de marketing heredado con document types limpios, migración de medios y alojamiento en la nube."
+    ],
+    "/services/mobile-app-development": [
+      "App de clientes multiplataforma con onboarding, inicio de sesión seguro, notificaciones push, gestión de perfil e integración API.",
+      "App móvil de operaciones de campo con sincronización offline, captura de medios, flujos basados en ubicación y pantallas de revisión de supervisores.",
+      "App móvil complementaria para portal existente con autenticación compartida, alertas y actualizaciones de estado en tiempo real."
+    ],
+    "/services/ai-driven-solutions": [
+      "Asistente de soporte AI entrenado con artículos de conocimiento aprobados, rutas de escalación y patrones de respuesta de servicio al cliente.",
+      "Analizador de documentación heredada que resume módulos, riesgos, entidades de datos y oportunidades de modernización.",
+      "Asistente de contenido AI para editores CMS con generación de borradores, controles de tono, verificaciones de cumplimiento y soporte de flujo de publicación."
+    ]
+  },
+  "demoFallback": [
+    "Piloto de modernización con descubrimiento, diseño de solución, implementación, validación y entrega lista para la nube.",
+    "Proyecto de mejora de flujos enfocado en reducir pasos manuales y mejorar la visibilidad operativa.",
+    "Compromiso de soporte y mejora para mantenibilidad a largo plazo, calidad y continuidad empresarial."
+  ],
+  "capabilityDefaults": {
+    "default": {
+      "define": "Flujo empresarial, restricciones del sistema actual, arquitectura objetivo, tareas de implementación, verificaciones de calidad, entrega operativa y criterios de éxito medibles.",
+      "outcome": "Un resultado práctico de modernización que reduce fricción, mejora la confiabilidad y prepara la plataforma para necesidades empresariales futuras."
+    },
+    "/services/custom-web-development": {
+      "define": "Roles de usuario, pantallas, entidades de dominio, flujos de datos, endpoints API, reglas de autenticación, comportamiento del panel, necesidades de informes, integraciones y arquitectura de despliegue.",
+      "outcome": "Una aplicación web o portal lista para producción con UI React mantenible, servicios backend seguros, manejo limpio de datos, cobertura de pruebas y hoja de ruta para módulos futuros."
+    },
+    "/services/mobile-app-development": {
+      "define": "Recorridos de usuario móvil, stack nativo o multiplataforma, pantallas de app, contratos API, comportamiento offline, notificaciones push, autenticación, pruebas en dispositivos, analítica y pasos de lanzamiento en app stores.",
+      "outcome": "Una app iOS/Android confiable que se conecta a sistemas empresariales, funciona bien en dispositivos reales, respalda flujos de usuario y está lista para lanzamiento e iteración."
+    },
+    "/services/cms-development": {
+      "define": "CMS origen y destino, inventario de contenido, mapeo de tipos de contenido, migración de medios, redirecciones URL, reconstrucción de plantillas, permisos editoriales, aprobaciones de flujo, integraciones y preservación SEO.",
+      "outcome": "Una plataforma CMS moderna donde el contenido se migra de forma segura, los editores trabajan más rápido, las URLs y el valor de búsqueda están protegidos y las experiencias digitales futuras son más fáciles de construir."
+    },
+    "/services/ai-driven-solutions": {
+      "define": "Caso de uso AI, fuentes de conocimiento aprobadas, prompts, guardrails, puntos de revisión humana, límites de privacidad de datos, integraciones de sistemas, métricas de éxito y rutas de respaldo.",
+      "outcome": "Un flujo AI útil que mejora la productividad, operaciones de contenido, calidad de respuesta de soporte o personalización de producto sin perder control empresarial."
+    },
+    "/services/cloud-services": {
+      "define": "Modelo de alojamiento, servicios en la nube, entornos, reglas de red/seguridad, almacenamiento, CDN, monitoreo, respaldo, necesidades de escalado, controles de costo y secuencia de migración.",
+      "outcome": "Una base en la nube segura que respalda rendimiento de aplicaciones, automatización de lanzamientos, observabilidad y crecimiento predecible."
+    },
+    "/services/qa-services": {
+      "define": "Recorridos críticos de usuario, escenarios de regresión, cobertura de dispositivo/navegador, verificaciones API, expectativas de rendimiento, objetivos de automatización, flujo de defectos y puertas de lanzamiento.",
+      "outcome": "Mayor confianza en lanzamientos con menos defectos en producción, criterios de aceptación más claros y validación repetible entre lanzamientos."
+    },
+    "/services/api-development-integration": {
+      "define": "Recursos API, contratos de solicitud y respuesta, autenticación, límites de tasa, manejo de errores, mapeo de datos, sistemas de terceros, versionado y documentación.",
+      "outcome": "Integraciones seguras que permiten que aplicaciones, plataformas CMS, servicios en la nube y herramientas empresariales intercambien datos de forma confiable."
+    }
+  }
+}

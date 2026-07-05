@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://offshorite.com/sitemap.xml
+Host: https://offshorite.com

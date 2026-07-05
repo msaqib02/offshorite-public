@@ -1,0 +1,28 @@
+{
+  "name": "offshorite-react-website",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Responsive React website for Offshorite digital transformation services.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/generate-crawler-assets.mjs && node scripts/generate-sitemap.mjs && node scripts/check-compliance.mjs && vite build",
+    "compliance": "node scripts/check-compliance.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "sitemap": "node scripts/generate-sitemap.mjs",
+    "crawler-assets": "node scripts/generate-crawler-assets.mjs",
+    "favicon": "node scripts/generate-favicon.mjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}

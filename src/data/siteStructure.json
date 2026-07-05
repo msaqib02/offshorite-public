@@ -1,0 +1,594 @@
+{
+  "brand": {
+    "name": "Offshorite",
+    "tagline": "Helping Companies Navigate Change Through Technology",
+    "positioning": "Offshorite is an offshore IT consultancy helping businesses modernize digital platforms, build scalable applications, move confidently to the cloud, and deliver software with disciplined project management and quality assurance.",
+    "tone": "Professional, clear, confident, modern, consultative, cost-conscious, and enterprise-ready."
+  },
+  "globalRequirements": {
+    "header": {
+      "logoText": "Offshorite",
+      "nav": [
+        "Home",
+        "Services dropdown",
+        "About Us",
+        "Blog external link",
+        "Contact Us"
+      ],
+      "primaryCTA": "Get a Free Consultation",
+      "blogPath": "/blog",
+      "blogBehavior": "Open the local React blog index route."
+    },
+    "footer": {
+      "columns": [
+        "Company summary",
+        "Services",
+        "Quick links",
+        "Contact/social"
+      ],
+      "blogPath": "/blog",
+      "blogBehavior": "Footer Blog link should open the local React blog index route."
+    },
+    "contactEmailBehavior": {
+      "recommendedFrontendFields": [
+        "name",
+        "email",
+        "company",
+        "serviceInterest",
+        "budgetRange",
+        "timeline",
+        "message"
+      ],
+      "recommendedApiRoute": "/api/contact",
+      "emailSubjectPattern": "New Offshorite Inquiry - {{serviceInterest}}",
+      "recipientPlaceholder": "team@offshorite.com",
+      "bodyTemplateFields": [
+        "Name",
+        "Email",
+        "Company",
+        "Service Interest",
+        "Budget Range",
+        "Timeline",
+        "Message",
+        "Submitted At"
+      ],
+      "staticSiteFallback": "Use EmailJS, Formspree, Netlify Forms, or a serverless function if no backend exists."
+    }
+  },
+  "routes": [
+    {
+      "path": "/",
+      "page": "Home"
+    },
+    {
+      "path": "/about",
+      "page": "About Us"
+    },
+    {
+      "path": "/services",
+      "page": "Services Overview"
+    },
+    {
+      "path": "/services/cms-development",
+      "page": "CMS Development & Digital Experience Platforms"
+    },
+    {
+      "path": "/services/custom-web-development",
+      "page": "Custom Web Application Development"
+    },
+    {
+      "path": "/services/cloud-services",
+      "page": "Cloud Services, Migration & Architecture"
+    },
+    {
+      "path": "/services/devops-ci-cd",
+      "page": "DevOps & CI/CD Pipeline Automation"
+    },
+    {
+      "path": "/services/project-management",
+      "page": "Project Management & Delivery Leadership"
+    },
+    {
+      "path": "/services/qa-services",
+      "page": "Quality Assurance & Testing Services"
+    },
+    {
+      "path": "/services/api-development-integration",
+      "page": "API Development & System Integration"
+    },
+    {
+      "path": "/services/ecommerce-solutions",
+      "page": "E-commerce & Online Business Solutions"
+    },
+    {
+      "path": "/services/ai-driven-solutions",
+      "page": "AI-Driven Solutions & Automation"
+    },
+    {
+      "path": "/services/database-design-optimization",
+      "page": "Database Design & Optimization"
+    },
+    {
+      "path": "/services/architecture-consulting",
+      "page": "Architecture Consulting & Technical Leadership"
+    },
+    {
+      "path": "/contact",
+      "page": "Contact Us"
+    }
+  ],
+  "servicePages": [
+    {
+      "title": "CMS Development & Digital Experience Platforms",
+      "slug": "/services/cms-development",
+      "navLabel": "CMS Development",
+      "summary": "Build, extend, migrate, upgrade, and manage CMS-powered websites and digital experience platforms using traditional, modular, and headless CMS architectures.",
+      "intro": "Offshorite helps organizations create flexible content platforms that are easy for editors to manage and strong enough for enterprise growth. We support CMS development, maintenance, upgrades, migrations, custom modules, theme development, cloud deployment, publishing workflows, and compliance-aware content operations.",
+      "services": [
+        "Custom CMS website and portal development",
+        "CMS maintenance, troubleshooting, upgrades, and performance tuning",
+        "CMS-to-CMS migration planning and execution",
+        "Theme development and responsive template customization",
+        "Custom plugin, module, widget, and extension development",
+        "Headless CMS architecture and API-first content delivery",
+        "Editorial workflow setup for content editors and publishers",
+        "Content governance, approvals, compliance checks, and audit-friendly workflows",
+        "CMS cloud deployment on Azure or AWS"
+      ],
+      "tech": [
+        "Orchard CMS",
+        "Orchard Core",
+        "WordPress",
+        "Kentico",
+        "Kontent.ai",
+        "Umbraco",
+        ".NET",
+        "React",
+        "Next.js",
+        "Azure",
+        "AWS"
+      ],
+      "why": [
+        "Deep experience across multiple CMS frameworks rather than one-platform-only delivery",
+        "Ability to combine CMS work with custom .NET, API, cloud, and frontend development",
+        "Focus on editor experience, publishing speed, governance, scalability, and long-term maintainability",
+        "Cost-efficient offshore delivery without compromising technical quality"
+      ],
+      "cta": "Modernize your CMS experience with a scalable platform your editors and customers can trust.",
+      "sections": [
+        {
+          "heading": "Orchard CMS / Orchard Core Development",
+          "body": "Custom modules, themes, migrations, and enterprise CMS implementations for businesses that need extensible .NET-based content platforms."
+        },
+        {
+          "heading": "WordPress Development",
+          "body": "Custom themes, plugin customization, performance optimization, page builder support, and content-focused business websites."
+        },
+        {
+          "heading": "Kentico & Kontent.ai",
+          "body": "Digital experience and headless CMS implementations for structured content, omnichannel publishing, and API-driven delivery."
+        },
+        {
+          "heading": "Umbraco CMS",
+          "body": "Open-source .NET CMS development for flexible websites, integrations, and editor-friendly content workflows."
+        }
+      ]
+    },
+    {
+      "title": "Custom Web Application Development",
+      "slug": "/services/custom-web-development",
+      "navLabel": "Custom Web Apps",
+      "summary": "Design and build scalable custom web applications, SaaS platforms, internal portals, APIs, and enterprise systems using modern frontend and backend technologies.",
+      "intro": "Offshorite delivers reliable web applications that solve real business problems. From MVPs to enterprise-grade platforms, we build maintainable systems using clean architecture, modern UI frameworks, secure APIs, and scalable backend services.",
+      "services": [
+        "Enterprise web application development",
+        "SaaS platform design and implementation",
+        "Custom business portals and dashboards",
+        "RESTful API and backend service development",
+        "Microservices and modular application architecture",
+        "Frontend development with React, Next.js, Gatsby, Knockout, and modern JavaScript",
+        "Backend development with .NET Core, ASP.NET MVC, Node.js, and Express.js",
+        "Legacy application modernization and feature enhancement",
+        "Web-to-PDF and document generation workflows",
+        "Interactive design tools and canvas-based web experiences"
+      ],
+      "tech": [
+        ".NET Core",
+        "ASP.NET MVC",
+        "C#",
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "Gatsby",
+        "Knockout.js",
+        "Redux",
+        "Tailwind CSS",
+        "ShadCN UI",
+        "Bootstrap",
+        "Material UI",
+        "Fabric UI"
+      ],
+      "why": [
+        "Strong hands-on engineering background with senior architecture experience",
+        "Ability to own both frontend and backend delivery",
+        "Focus on clean code, SOLID principles, performance, usability, and maintainability",
+        "Experience building scalable products, portals, e-commerce tools, and enterprise platforms"
+      ],
+      "cta": "Turn your business idea into a secure, scalable, and production-ready web application.",
+      "sections": [
+        {
+          "heading": ".NET Core Application Development",
+          "body": "Scalable web applications, APIs, enterprise systems, and cloud-ready backend services using .NET Core and C#."
+        },
+        {
+          "heading": "Full-Stack Development",
+          "body": "End-to-end delivery across UI, APIs, business logic, databases, integrations, and deployment pipelines."
+        },
+        {
+          "heading": "React & Next.js Development",
+          "body": "Modern frontend experiences built for performance, SEO, responsiveness, and maintainable component architecture."
+        },
+        {
+          "heading": "Node.js API Development",
+          "body": "Backend services, integrations, API layers, and real-time features using Node.js and Express.js."
+        }
+      ]
+    },
+    {
+      "title": "Cloud Services, Migration & Architecture",
+      "slug": "/services/cloud-services",
+      "navLabel": "Cloud Services",
+      "summary": "Plan, deploy, optimize, and secure cloud infrastructure on Azure and AWS for web applications, CMS platforms, APIs, storage, media delivery, and enterprise workloads.",
+      "intro": "Offshorite helps businesses move from fragile infrastructure to scalable, cost-optimized cloud environments. We design cloud architectures that support performance, security, automation, and growth across Azure and AWS.",
+      "services": [
+        "Azure and AWS cloud architecture planning",
+        "Application hosting and deployment on cloud platforms",
+        "Cloud migration and modernization for existing applications",
+        "Azure Web Apps, Virtual Machines, Blob Storage, CDN, Redis Cache, and Cosmos DB setup",
+        "AWS Amplify, CloudFront, S3, Elastic Beanstalk, Lambda, API Gateway, ECS, and EKS support",
+        "Secure networking with private endpoints, NAT gateways, reverse proxy, and infrastructure security controls",
+        "Cloud storage and media delivery optimization",
+        "Cloud cost optimization and performance tuning",
+        "Monitoring, logging, and operational readiness"
+      ],
+      "tech": [
+        "Microsoft Azure",
+        "AWS",
+        "Azure Web Apps",
+        "Azure VM",
+        "Azure Blob Storage",
+        "Azure CDN",
+        "Azure Redis Cache",
+        "Cosmos DB",
+        "Azure DevOps",
+        "AWS Amplify",
+        "CloudFront",
+        "S3",
+        "Elastic Beanstalk",
+        "Lambda",
+        "Lambda@Edge",
+        "API Gateway",
+        "ECS",
+        "EKS",
+        "CloudWatch"
+      ],
+      "why": [
+        "Practical cloud delivery experience across both Azure and AWS",
+        "Strong understanding of application architecture, not just infrastructure setup",
+        "Ability to deploy CMS, SaaS, media, API, and enterprise systems in cloud-first environments",
+        "Security, cost efficiency, scalability, and delivery automation are built into the approach"
+      ],
+      "cta": "Build a cloud foundation that is secure, scalable, automated, and ready for growth.",
+      "sections": [
+        {
+          "heading": "Azure Cloud Services",
+          "body": "Web app hosting, virtual machines, storage, CDN, SSO, Redis, Cosmos DB, private endpoints, NAT gateways, and secure cloud deployments."
+        },
+        {
+          "heading": "AWS Cloud Services",
+          "body": "CloudFront, S3, Elastic Beanstalk, Lambda, Lambda@Edge, API Gateway, ECS, EKS, CloudWatch, and AWS-based application delivery."
+        },
+        {
+          "heading": "Cloud Migration",
+          "body": "Assessment, planning, migration, validation, performance optimization, and post-migration support."
+        },
+        {
+          "heading": "Cloud Optimization",
+          "body": "Reduce waste, improve performance, strengthen security, and align cloud spend with business value."
+        }
+      ]
+    },
+    {
+      "title": "DevOps & CI/CD Pipeline Automation",
+      "slug": "/services/devops-ci-cd",
+      "navLabel": "DevOps & CI/CD",
+      "summary": "Automate build, release, testing, and deployment workflows to help teams ship faster with fewer manual errors.",
+      "intro": "Offshorite supports modern software delivery through DevOps practices that bring development, QA, infrastructure, and release management together. We help teams create repeatable, traceable, and reliable delivery pipelines.",
+      "services": [
+        "Azure DevOps pipeline setup and maintenance",
+        "CI/CD automation for frontend and backend applications",
+        "Build and release workflows for .NET, Node.js, React, and CMS platforms",
+        "Environment management for dev, staging, QA, and production",
+        "Deployment automation to Azure and AWS",
+        "Version control workflows and release governance",
+        "Integration of QA checks into release pipelines",
+        "Rollback planning and deployment reliability improvements"
+      ],
+      "tech": [
+        "Azure DevOps",
+        "Git",
+        "CI/CD",
+        "Azure Pipelines",
+        "AWS Pipelines",
+        ".NET Core",
+        "React",
+        "Node.js",
+        "CMS deployment workflows"
+      ],
+      "why": [
+        "Experience connecting development, QA, cloud, and project management into one delivery process",
+        "Reduces manual deployment risk and improves release consistency",
+        "Supports faster iteration while preserving stability and accountability"
+      ],
+      "cta": "Move from manual releases to reliable, automated delivery pipelines.",
+      "sections": []
+    },
+    {
+      "title": "Project Management & Delivery Leadership",
+      "slug": "/services/project-management",
+      "navLabel": "Project Management",
+      "summary": "Lead technology projects from idea to launch using agile planning, stakeholder communication, risk management, documentation, and disciplined delivery governance.",
+      "intro": "Offshorite combines technical expertise with professional project management. We help businesses turn requirements into actionable plans, manage distributed teams, track risks, align stakeholders, and deliver measurable outcomes.",
+      "services": [
+        "Agile project management using Scrum, Kanban, and hybrid methods",
+        "Product roadmap, backlog, sprint planning, reviews, and retrospectives",
+        "Business and technical requirements gathering",
+        "Stakeholder communication, executive reporting, and delivery updates",
+        "Risk identification, mitigation planning, and issue resolution",
+        "Resource planning, timelines, milestones, and delivery tracking",
+        "Technical documentation, WBS creation, and audit-friendly records",
+        "Cross-functional coordination across development, QA, infrastructure, and business teams",
+        "CMS-specific workflow management for content editors, publishing teams, approvals, and compliance",
+        "Budget awareness, scope control, and offshore delivery management"
+      ],
+      "tech": [
+        "Jira",
+        "Confluence",
+        "Trello",
+        "Azure DevOps Boards",
+        "Scrum",
+        "Kanban",
+        "PMP practices",
+        "Agile delivery",
+        "Executive reporting"
+      ],
+      "why": [
+        "Strong combination of software architecture and project management experience",
+        "Able to communicate with executives, product teams, developers, QA, and infrastructure teams",
+        "Experience leading offshore teams and managing end-to-end digital product delivery",
+        "PMP training and practical agile delivery experience help reduce uncertainty and improve execution"
+      ],
+      "cta": "Deliver projects with clarity, accountability, transparency, and technical confidence.",
+      "sections": [
+        {
+          "heading": "CMS Project Management",
+          "body": "Manage content editors, publishing workflows, compliance approvals, migration planning, and governance for CMS-based platforms."
+        },
+        {
+          "heading": "Technical Delivery Leadership",
+          "body": "Translate business goals into architecture, milestones, sprint plans, and production-ready outcomes."
+        },
+        {
+          "heading": "Stakeholder Alignment",
+          "body": "Keep business owners, executives, delivery teams, and technical contributors aligned throughout the project lifecycle."
+        }
+      ]
+    },
+    {
+      "title": "Quality Assurance & Testing Services",
+      "slug": "/services/qa-services",
+      "navLabel": "QA Services",
+      "summary": "Deliver reliable software through manual testing, automated testing, regression coverage, performance checks, and release-focused QA processes.",
+      "intro": "Offshorite helps teams release software with greater confidence. Our QA services are designed to identify defects early, validate business workflows, improve user experience, and support stable production releases.",
+      "services": [
+        "Manual functional testing",
+        "Automated test planning and implementation",
+        "Regression testing for ongoing releases",
+        "Performance, load, and reliability testing",
+        "Cross-browser and responsive testing",
+        "CMS workflow and publishing validation",
+        "API testing and integration validation",
+        "Defect tracking, reporting, and release readiness checks",
+        "QA process setup within agile and CI/CD delivery pipelines"
+      ],
+      "tech": [
+        "Manual QA",
+        "Automated QA",
+        "Regression testing",
+        "Performance testing",
+        "API testing",
+        "Selenium",
+        "Cypress",
+        "JMeter",
+        "Azure DevOps",
+        "Jira"
+      ],
+      "why": [
+        "QA is treated as part of delivery, not a final afterthought",
+        "Testing approach covers business workflows, technical integrations, and user experience",
+        "Supports faster releases through automation and structured test planning"
+      ],
+      "cta": "Improve release confidence with QA services built around real business workflows.",
+      "sections": []
+    },
+    {
+      "title": "API Development & System Integration",
+      "slug": "/services/api-development-integration",
+      "navLabel": "API & Integration",
+      "summary": "Build secure, scalable APIs and connect business systems, CMS platforms, cloud services, authentication providers, payment gateways, and third-party tools.",
+      "intro": "Modern digital platforms depend on reliable integrations. Offshorite designs and develops API layers that allow applications, CMS platforms, CRMs, cloud services, and external systems to communicate securely and efficiently.",
+      "services": [
+        "RESTful API development with .NET Core and Node.js",
+        "API integration with CMS, CRM, payment, authentication, and cloud services",
+        "OAuth and JWT-based authentication workflows",
+        "Google, LinkedIn, Apple, and enterprise login integrations",
+        "Third-party service integration and workflow automation",
+        "API documentation, testing, and versioning",
+        "Backend services for web, mobile, and SaaS platforms"
+      ],
+      "tech": [
+        ".NET Core Web API",
+        "Node.js",
+        "Express.js",
+        "REST",
+        "JWT",
+        "OAuth",
+        "Swagger/OpenAPI",
+        "Azure AD",
+        "Payment integrations",
+        "CRM integrations"
+      ],
+      "why": [
+        "Strong backend and architecture experience",
+        "Secure integration patterns for modern applications",
+        "Ability to connect APIs with CMS, frontend, cloud, AI, and business workflows"
+      ],
+      "cta": "Connect your systems with secure, maintainable APIs and integrations.",
+      "sections": []
+    },
+    {
+      "title": "E-commerce & Online Business Solutions",
+      "slug": "/services/ecommerce-solutions",
+      "navLabel": "E-commerce",
+      "summary": "Create online selling, booking, checkout, product management, payment, and customer engagement workflows for digital businesses.",
+      "intro": "Offshorite helps businesses build e-commerce and online service platforms that support selling, booking, customer journeys, payments, and content-driven commerce. Our experience includes custom e-commerce platforms, product tools, and service workflow systems.",
+      "services": [
+        "Custom e-commerce platform development",
+        "Product catalog, checkout, booking, and order workflow development",
+        "Payment integration and subscription workflows",
+        "Customer portals and CRM-connected commerce experiences",
+        "Print-ready PDF generation and online design tools",
+        "CMS-powered product and content management",
+        "Performance and usability improvements for online sales flows"
+      ],
+      "tech": [
+        ".NET",
+        "ASP.NET MVC",
+        "React",
+        "Node.js",
+        "CMS platforms",
+        "Payment integrations",
+        "PDF generation",
+        "CRM workflows"
+      ],
+      "why": [
+        "Experience with .NET-based e-commerce platforms and custom online tools",
+        "Ability to combine CMS, custom app development, APIs, and cloud hosting",
+        "Focus on business outcomes, usability, and scalable transaction workflows"
+      ],
+      "cta": "Build online buying, booking, and customer engagement experiences that scale.",
+      "sections": []
+    },
+    {
+      "title": "AI-Driven Solutions & Automation",
+      "slug": "/services/ai-driven-solutions",
+      "navLabel": "AI Solutions",
+      "summary": "Integrate AI capabilities into digital products, workflows, chatbots, content generation, recommendations, and business process automation.",
+      "intro": "Offshorite helps organizations adopt AI in practical, product-focused ways. We integrate AI APIs into applications to automate responses, improve workflows, support content creation, and provide personalized recommendations.",
+      "services": [
+        "AI chatbot integration for websites and platforms",
+        "GPT-based response generation and workflow assistance",
+        "AI content generation for digital platforms",
+        "Recommendation workflows for learning paths, achievements, or user journeys",
+        "AI-assisted CRM and customer engagement features",
+        "Automation of repetitive business and support processes",
+        "AI feature integration into SaaS platforms and custom web applications"
+      ],
+      "tech": [
+        "GPT APIs",
+        "AI chatbots",
+        "React",
+        ".NET Core",
+        "Node.js",
+        "CRM workflows",
+        "Automation APIs"
+      ],
+      "why": [
+        "Practical product experience integrating GPT-based APIs",
+        "Ability to combine AI features with real application workflows",
+        "Focus on useful automation, not generic AI hype"
+      ],
+      "cta": "Add AI features that improve productivity, engagement, and customer experience.",
+      "sections": []
+    },
+    {
+      "title": "Database Design & Optimization",
+      "slug": "/services/database-design-optimization",
+      "navLabel": "Database Optimization",
+      "summary": "Design, optimize, and support relational and cloud databases for web applications, CMS platforms, SaaS products, and business systems.",
+      "intro": "Offshorite supports database design and optimization for applications that need reliable data structures, scalable queries, strong performance, and maintainable schemas. We help teams improve database foundations for current needs and future growth.",
+      "services": [
+        "Database schema design and review",
+        "SQL query optimization and performance tuning",
+        "Entity Framework and data access layer optimization",
+        "Database-backed API and application architecture",
+        "Cloud database support for Azure SQL, Cosmos DB, SQL Server, MySQL, PostgreSQL, and MS SQL-based products",
+        "Data migration planning and validation",
+        "Indexing strategy and maintainability improvements"
+      ],
+      "tech": [
+        "SQL Server",
+        "MS SQL",
+        "MySQL",
+        "PostgreSQL",
+        "Cosmos DB",
+        "Azure SQL",
+        "Entity Framework",
+        "EF Core",
+        "LINQ"
+      ],
+      "why": [
+        "Strong backend engineering and architecture background",
+        "Experience with enterprise applications, SaaS systems, CMS platforms, and custom portals",
+        "Focus on performance, reliability, and clean data access patterns"
+      ],
+      "cta": "Improve application speed and reliability with better database design and optimization.",
+      "sections": []
+    },
+    {
+      "title": "Architecture Consulting & Technical Leadership",
+      "slug": "/services/architecture-consulting",
+      "navLabel": "Architecture Consulting",
+      "summary": "Provide architecture guidance, technology selection, solution design, technical proposals, feasibility analysis, and team mentorship for complex software initiatives.",
+      "intro": "Offshorite helps businesses make better technical decisions before and during development. We provide architecture consulting that aligns business goals, budget, team capabilities, and long-term scalability.",
+      "services": [
+        "Solution architecture and platform design",
+        "Technology stack recommendation and framework selection",
+        "Feasibility reports, estimates, budget planning, and technical proposals",
+        "Architecture reviews and modernization planning",
+        "Clean architecture, SOLID principles, and maintainability guidance",
+        "Mentorship for engineering teams and technical leads",
+        "Pre-sales support, client-facing solution presentations, and discovery workshops"
+      ],
+      "tech": [
+        "Solution Architecture",
+        ".NET",
+        "React",
+        "Node.js",
+        "CMS",
+        "Azure",
+        "AWS",
+        "Agile delivery",
+        "Technical documentation"
+      ],
+      "why": [
+        "Experience as Software Architect and Technical Project Manager",
+        "Can bridge business needs, technical delivery, and team execution",
+        "Strong background in enterprise digital transformation and offshore delivery"
+      ],
+      "cta": "Start your project with clear architecture, realistic estimates, and a delivery-ready roadmap.",
+      "sections": []
+    }
+  ]
+}

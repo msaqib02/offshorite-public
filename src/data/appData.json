@@ -1,0 +1,225 @@
+{
+  "global": {
+    "contactEmail": "team@offshorite.com",
+    "companyLocation": "Regina, Saskatchewan, Canada",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Regina%2C%20Saskatchewan%2C%20Canada"
+  },
+  "languages": {
+    "en": { "label": "EN", "name": "English", "dir": "ltr" },
+    "es": { "label": "ES", "name": "Espanol", "dir": "ltr" },
+    "fr": { "label": "FR", "name": "Francais", "dir": "ltr" },
+    "ar": { "label": "AR", "name": "العربية", "dir": "rtl" },
+    "de": { "label": "DE", "name": "Deutsch", "dir": "ltr" },
+    "pt": { "label": "PT", "name": "Portugues", "dir": "ltr" },
+    "hi": { "label": "HI", "name": "हिन्दी", "dir": "ltr" },
+    "zh": { "label": "ZH", "name": "中文", "dir": "ltr" },
+    "ru": { "label": "RU", "name": "Русский", "dir": "ltr" },
+    "ur": { "label": "UR", "name": "اردو", "dir": "rtl" }
+  },
+  "mobileDevelopmentService": {
+    "title": "Mobile App Development",
+    "slug": "/services/mobile-app-development",
+    "navLabel": "Mobile Apps",
+    "summary": "Design and build iOS, Android, and cross-platform mobile apps connected to secure APIs, legacy systems, CMS content, and cloud services.",
+    "intro": "Offshorite turns mobile ideas into production-ready apps by defining user journeys, app architecture, API contracts, authentication, offline behavior, push notifications, analytics, QA coverage, and app store readiness.",
+    "services": [
+      "iOS and Android mobile application development",
+      "Cross-platform apps with React Native and Flutter",
+      "Mobile UX flows, wireframes, prototypes, and design systems",
+      "Secure mobile API integration and authentication",
+      "Push notifications, offline sync, media workflows, and location-aware features",
+      "Mobile app modernization and performance improvement",
+      "App store release preparation and post-launch support",
+      "Mobile QA across devices, screen sizes, and operating systems"
+    ],
+    "tech": ["React Native", "Flutter", "iOS", "Android", "Firebase", "Azure", "AWS", "REST APIs", "OAuth", "Push Notifications"],
+    "why": [
+      "Mobile delivery is connected with backend, cloud, QA, and product strategy",
+      "Cross-platform execution helps reduce cost while preserving user experience",
+      "Security, performance, device coverage, and maintainability are designed from the start"
+    ],
+    "cta": "Launch a mobile experience that connects customers, teams, and business systems with confidence.",
+    "sections": [
+      { "heading": "Cross-platform delivery", "body": "Build efficient mobile applications with shared codebases while keeping native-quality interaction patterns." },
+      { "heading": "Connected mobile products", "body": "Integrate mobile apps with APIs, CMS platforms, cloud services, payment flows, CRM, and analytics." }
+    ]
+  },
+  "serviceEnhancements": {
+    "/services/cms-development": {
+      "summary": "Modernize CMS platforms, migrate between CMS frameworks, rebuild content models, improve editor workflows, and support Orchard, WordPress, Kentico, Kontent.ai, and Umbraco delivery.",
+      "intro": "Offshorite helps organizations transform legacy CMS platforms into maintainable digital experience systems. We plan CMS-to-CMS migrations, map content types, rebuild templates, migrate media libraries, preserve SEO URLs, redesign publishing workflows, and connect content delivery with modern frontend, APIs, cloud, and governance needs.",
+      "services": [
+        "CMS-to-CMS migration strategy and execution",
+        "Orchard CMS and Orchard Core modernization",
+        "WordPress rebuilds, plugin cleanup, and performance tuning",
+        "Kentico to Kontent.ai or headless CMS migration",
+        "Umbraco content model, templates, and integration development",
+        "Content inventory, URL mapping, redirects, and SEO preservation",
+        "Headless CMS architecture with API-first content delivery",
+        "Editorial workflows, approvals, governance, and compliance controls",
+        "CMS cloud deployment on Azure or AWS"
+      ]
+    },
+    "/services/custom-web-development": {
+      "summary": "Modernize legacy web applications into scalable portals, SaaS products, dashboards, API-backed platforms, and enterprise systems.",
+      "intro": "Offshorite rebuilds aging applications into maintainable digital platforms. We define domain models, user roles, React interfaces, API contracts, data flows, authentication, reporting, admin portals, integrations, test coverage, and deployment architecture."
+    },
+    "/services/ai-driven-solutions": {
+      "summary": "Use AI to accelerate discovery, automate workflows, generate content, improve support, and add intelligent product features to existing platforms.",
+      "intro": "Offshorite applies AI where it improves real business workflows: legacy analysis, content operations, support automation, recommendations, knowledge assistants, reporting summaries, and AI-enabled product features connected to existing systems."
+    }
+  },
+  "cmsPlatforms": [
+    {
+      "slug": "/services/cms-development/orchard-cms",
+      "title": "Orchard CMS / Orchard Core Development",
+      "navLabel": "Orchard CMS",
+      "summary": "Custom modules, themes, migrations, multi-tenant CMS architecture, and Orchard Core modernization.",
+      "content": "Offshorite supports Orchard CMS and Orchard Core implementations for organizations that need extensible .NET-based content platforms. We migrate legacy Orchard installations, rebuild modules, update themes, redesign content parts, improve editor workflows, and deploy Orchard Core on secure cloud infrastructure."
+    },
+    {
+      "slug": "/services/cms-development/wordpress",
+      "title": "WordPress Development & Migration",
+      "navLabel": "WordPress",
+      "summary": "WordPress rebuilds, custom themes, plugin cleanup, CMS migration, performance tuning, and editor experience improvements.",
+      "content": "We help teams move from fragile WordPress builds to maintainable websites with cleaner themes, controlled plugins, improved speed, structured content, SEO-safe redirects, and better publishing operations."
+    },
+    {
+      "slug": "/services/cms-development/kentico-kontent",
+      "title": "Kentico & Kontent.ai Development",
+      "navLabel": "Kentico / Kontent.ai",
+      "summary": "Digital experience platform work, structured content, headless CMS migration, and omnichannel delivery.",
+      "content": "Offshorite supports Kentico and Kontent.ai migrations for organizations moving toward structured content and API-first publishing. We map content types, rebuild components, integrate frontend apps, and protect SEO and governance requirements."
+    },
+    {
+      "slug": "/services/cms-development/umbraco",
+      "title": "Umbraco CMS Development",
+      "navLabel": "Umbraco",
+      "summary": "Open-source .NET CMS development, content modeling, integrations, editor workflows, and migration support.",
+      "content": "We build and modernize Umbraco platforms with clean document types, reusable components, API integrations, cloud deployment, and migration paths from older CMS frameworks."
+    }
+  ],
+  "featuredServiceSlugs": [
+    "/services/ai-driven-solutions",
+    "/services/mobile-app-development",
+    "/services/custom-web-development",
+    "/services/cloud-services",
+    "/services/cms-development",
+    "/services/qa-services"
+  ],
+  "serviceCategories": [
+    {
+      "name": "AI & Automation",
+      "summary": "AI-assisted discovery, workflow automation, legacy analysis, support assistants, and intelligent product features.",
+      "slugs": ["/services/ai-driven-solutions", "/services/api-development-integration", "/services/database-design-optimization"]
+    },
+    {
+      "name": "Application Modernization",
+      "summary": "Transform existing web, mobile, e-commerce, CMS, and internal business platforms into scalable products.",
+      "slugs": ["/services/mobile-app-development", "/services/custom-web-development", "/services/ecommerce-solutions", "/services/cms-development"]
+    },
+    {
+      "name": "Cloud, DevOps & QA",
+      "summary": "Cloud migration, automated releases, test coverage, delivery governance, and operational readiness.",
+      "slugs": ["/services/cloud-services", "/services/devops-ci-cd", "/services/qa-services", "/services/architecture-consulting"]
+    }
+  ],
+  "deliveryMetricValues": [82, 88, 91, 84, 89],
+  "deliveryMetrics": [
+    { "label": "Discovery", "value": 82, "detail": "Legacy platform clarity" },
+    { "label": "Migration", "value": 88, "detail": "CMS and data transition readiness" },
+    { "label": "Build", "value": 91, "detail": "Modern app delivery confidence" },
+    { "label": "QA", "value": 84, "detail": "Regression and release coverage" },
+    { "label": "Cloud", "value": 89, "detail": "Deployment and scale readiness" }
+  ],
+  "technologyLogos": [
+    { "name": "React", "mark": "Re" },
+    { "name": "Next.js", "mark": "Nx" },
+    { "name": "Gatsby", "mark": "Ga" },
+    { "name": ".NET Core", "mark": ".N" },
+    { "name": "ASP.NET MVC", "mark": "MC" },
+    { "name": "Node.js", "mark": "Nd" },
+    { "name": "Express.js", "mark": "Ex" },
+    { "name": "React Native", "mark": "RN" },
+    { "name": "Flutter", "mark": "Fl" },
+    { "name": "Azure", "mark": "Az" },
+    { "name": "AWS", "mark": "Aw" },
+    { "name": "WordPress", "mark": "Wp" },
+    { "name": "Orchard Core", "mark": "Oc" },
+    { "name": "Umbraco", "mark": "Um" },
+    { "name": "Kentico", "mark": "Ke" },
+    { "name": "Kontent.ai", "mark": "Ko" },
+    { "name": "SQL Server", "mark": "Sq" },
+    { "name": "PostgreSQL", "mark": "Pg" },
+    { "name": "MongoDB", "mark": "Mg" }
+  ],
+  "toolLogos": [
+    { "name": "Azure DevOps", "mark": "AD" },
+    { "name": "GitHub Actions", "mark": "GH" },
+    { "name": "Docker", "mark": "Do" },
+    { "name": "Kubernetes", "mark": "K8" },
+    { "name": "Terraform", "mark": "Tf" },
+    { "name": "Jira", "mark": "Ji" },
+    { "name": "Confluence", "mark": "Cf" },
+    { "name": "Figma", "mark": "Fi" },
+    { "name": "Postman", "mark": "Pm" },
+    { "name": "Swagger", "mark": "Sw" },
+    { "name": "Playwright", "mark": "Pw" },
+    { "name": "Selenium", "mark": "Se" },
+    { "name": "OpenAI API", "mark": "AI" },
+    { "name": "Azure AI", "mark": "AA" },
+    { "name": "GitHub Copilot", "mark": "Co" },
+    { "name": "LangChain", "mark": "Lc" },
+    { "name": "Pinecone", "mark": "Pi" },
+    { "name": "Power BI", "mark": "BI" }
+  ],
+  "clientLogos": [
+    { "name": "Digital Print Platform", "id": "digital-print-platform", "tone": "cyan", "mark": "print" },
+    { "name": "Sales Workflow Team", "id": "sales-workflow-team", "tone": "blue", "mark": "flow" },
+    { "name": "Operations SaaS Team", "id": "operations-saas-team", "tone": "purple", "mark": "ops" },
+    { "name": "Product Studio", "id": "product-studio", "tone": "cyan", "mark": "studio" },
+    { "name": "Advertising Operations", "id": "advertising-operations", "tone": "blue", "mark": "ads" },
+    { "name": "AI Product Lab", "id": "ai-product-lab", "tone": "purple", "mark": "ai" }
+  ],
+  "testimonials": [
+    { "quote": "Offshorite brought structure to a CMS migration that had too many moving pieces. The roadmap became clear within the first workshop.", "name": "Director of Digital Platforms", "meta": "CMS modernization" },
+    { "quote": "They understood the old system before suggesting a rebuild. That made the modernization plan credible.", "name": "IT Director", "meta": "Legacy application rebuild" },
+    { "quote": "The mobile plan covered product flow, APIs, testing, and launch readiness. It felt like one connected delivery track.", "name": "Product Owner", "meta": "Mobile application" },
+    { "quote": "The AI proof of concept automated a real support workflow instead of chasing hype.", "name": "Customer Experience Lead", "meta": "AI automation" },
+    { "quote": "The QA process caught edge cases before release and gave stakeholders real confidence.", "name": "Release Manager", "meta": "QA services" },
+    { "quote": "Their API integration work made several disconnected systems feel like one platform.", "name": "Operations Lead", "meta": "API integration" },
+    { "quote": "Our deployment process became repeatable, documented, and much less stressful.", "name": "Engineering Manager", "meta": "DevOps" },
+    { "quote": "They understood CMS editors and developers, which made the final platform easier to adopt.", "name": "Content Operations Manager", "meta": "Digital experience" },
+    { "quote": "Cloud recommendations were practical, cost-aware, and grounded in how our product actually runs.", "name": "VP Engineering", "meta": "Cloud architecture" },
+    { "quote": "The e-commerce workflow work improved checkout clarity and reduced manual operational steps.", "name": "Commercial Systems Lead", "meta": "E-commerce" },
+    { "quote": "Offshorite helped turn a fragile internal portal into a maintainable business platform.", "name": "Business Systems Lead", "meta": "Portal modernization" },
+    { "quote": "They translated technical tradeoffs into decisions leadership could actually make.", "name": "COO", "meta": "Technical leadership" }
+  ],
+  "recentProjects": [
+    {
+      "title": "Legacy CMS to Headless Experience Platform",
+      "type": "CMS Migration",
+      "summary": "Mapped legacy content, migrated structured pages, rebuilt editorial workflows, preserved redirects, and launched an API-first content model."
+    },
+    {
+      "title": "Internal Portal Modernization",
+      "type": "Custom Web App",
+      "summary": "Rebuilt an aging business portal with React, secure APIs, role-based dashboards, reporting, document workflows, and automated releases."
+    },
+    {
+      "title": "Mobile Field Operations App",
+      "type": "Mobile App",
+      "summary": "Designed a cross-platform mobile app with offline sync, push notifications, secure authentication, media capture, and backend integration."
+    },
+    {
+      "title": "AI Knowledge Assistant for Support Teams",
+      "type": "AI Automation",
+      "summary": "Connected support content, FAQs, and internal process documents into an AI assistant with controlled responses and escalation rules."
+    }
+  ],
+  "seoDefaults": {
+    "title": "Offshorite | Offshore IT Experts for Digital Transformation",
+    "description": "Offshorite helps companies digitally transform legacy platforms, migrate CMS frameworks, build modern web and mobile apps, and deliver cloud-ready software.",
+    "keywords": "offshore IT experts, Regina software company, digital transformation, legacy platform modernization, CMS migration, mobile app development"
+  }
+}
